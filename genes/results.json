@@ -1,0 +1,179 @@
+{
+ "pips": 1000,
+ "kinds": {
+  "helpful": {
+   "push": 0.5,
+   "surv": [
+    0.9,
+    0.95,
+    1
+   ],
+   "note": "fair; each copy makes a Pip a bit more likely to grow up"
+  },
+  "harmful": {
+   "push": 0.5,
+   "surv": [
+    1,
+    0.95,
+    0.4
+   ],
+   "note": "fair; hurts the Pip, badly with two copies"
+  },
+  "pushy": {
+   "push": 0.9,
+   "surv": [
+    1,
+    0.95,
+    0.4
+   ],
+   "note": "same harm, but handed over 9 times in 10"
+  },
+  "deadly": {
+   "push": 0.9,
+   "surv": [
+    1,
+    1,
+    0
+   ],
+   "note": "handed over 9 times in 10; a Pip with two copies never grows up"
+  }
+ },
+ "helpful": {
+  "start": 20,
+  "gens": 150,
+  "goneAt": -1,
+  "everyoneAt": 148,
+  "endCarriers": 993,
+  "endTwo": 838,
+  "endLostPer1000": 9,
+  "lostAtStart": 127,
+  "at10": 35,
+  "at20": 77,
+  "at30": 126,
+  "at50": 307,
+  "peakLost": 127
+ },
+ "harmful": {
+  "start": 20,
+  "gens": 150,
+  "goneAt": 19,
+  "everyoneAt": -1,
+  "endCarriers": 0,
+  "endTwo": 0,
+  "endLostPer1000": 0,
+  "lostAtStart": 0,
+  "at10": 4,
+  "at20": 0,
+  "at30": 0,
+  "at50": 0,
+  "peakLost": 2
+ },
+ "pushy": {
+  "start": 20,
+  "gens": 150,
+  "goneAt": -1,
+  "everyoneAt": 16,
+  "endCarriers": 1000,
+  "endTwo": 1000,
+  "endLostPer1000": 1518,
+  "lostAtStart": 0,
+  "at10": 780,
+  "at20": 1000,
+  "at30": 1000,
+  "at50": 1000,
+  "peakLost": 1659
+ },
+ "deadly": {
+  "start": 20,
+  "gens": 150,
+  "goneAt": -1,
+  "everyoneAt": -1,
+  "endCarriers": 889,
+  "endTwo": 0,
+  "endLostPer1000": 1819,
+  "lostAtStart": 1,
+  "at10": 765,
+  "at20": 874,
+  "at30": 882,
+  "at50": 886,
+  "peakLost": 2302
+ },
+ "single": {
+  "harmful": {
+   "towns": 1000,
+   "tookHold": 0
+  },
+  "pushy": {
+   "towns": 1000,
+   "tookHold": 717
+  },
+  "helpful": {
+   "towns": 1000,
+   "tookHold": 93
+  }
+ },
+ "hitch": {
+  "seed": 2,
+  "at5": 8,
+  "at10": 56,
+  "at20": 975,
+  "at40": 1000,
+  "everyoneAt": 23,
+  "endCarriers": 1000,
+  "endLostPer1000": 1506,
+  "endTwo": 1000,
+  "halfAt": 16
+ },
+ "dial": {
+  "1": {
+   "towns": 10,
+   "collapsed": 10,
+   "carriers": null,
+   "lostPer1000": null
+  },
+  "0.5": {
+   "towns": 10,
+   "collapsed": 0,
+   "carriers": 0,
+   "lostPer1000": 0
+  },
+  "0.6": {
+   "towns": 10,
+   "collapsed": 0,
+   "carriers": 332,
+   "lostPer1000": 41
+  },
+  "0.7": {
+   "towns": 10,
+   "collapsed": 0,
+   "carriers": 566,
+   "lostPer1000": 186
+  },
+  "0.8": {
+   "towns": 10,
+   "collapsed": 0,
+   "carriers": 747,
+   "lostPer1000": 557
+  },
+  "0.9": {
+   "towns": 10,
+   "collapsed": 0,
+   "carriers": 890,
+   "lostPer1000": 1797
+  },
+  "0.95": {
+   "towns": 10,
+   "collapsed": 0,
+   "carriers": 948,
+   "lostPer1000": 4301
+  }
+ },
+ "collapse": {
+  "collapsedAt": 14,
+  "carriers": [
+   20,
+   480,
+   973
+  ]
+ }
+}

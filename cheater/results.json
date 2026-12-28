@@ -1,0 +1,1906 @@
+{
+ "meta": {
+  "fair": 0.16666666666666666,
+  "loaded": 0.3333333333333333,
+  "date": "2026-12-22"
+ },
+ "luck": {
+  "towns": 200,
+  "pips": 1000,
+  "rolls": 30,
+  "honestAvgSixes": 5,
+  "cheaterAvgSixes": 10,
+  "luckiestHonestAvg": 12.405,
+  "luckiestHonestMin": 11,
+  "luckiestHonestMax": 16,
+  "honestWith10PlusAvg": 19.585,
+  "honestWith10PlusMin": 9,
+  "honestWith10PlusMax": 34,
+  "exactChance10Plus": 0.019706283768967884,
+  "townsWhereLuckiestBeatsAvgCheater": 200,
+  "hist": [
+   3.95,
+   25.375,
+   73.435,
+   136.28,
+   184.74,
+   192.065,
+   160.72,
+   109.125,
+   63.255,
+   31.47,
+   13.11,
+   4.655,
+   1.275,
+   0.405,
+   0.11,
+   0.02,
+   0.01,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "cheaterUnder10Exact": 0.4317443555785161
+ },
+ "simpleTests": [
+  {
+   "rolls": 6,
+   "accuseAt": 2,
+   "wronglyAccused": 0.2632244513031552,
+   "caught": 0.6488340192043901
+  },
+  {
+   "rolls": 6,
+   "accuseAt": 3,
+   "wronglyAccused": 0.062285665294924596,
+   "caught": 0.31961591220850505
+  },
+  {
+   "rolls": 12,
+   "accuseAt": 4,
+   "wronglyAccused": 0.12517809268000268,
+   "caught": 0.6069253219077955
+  },
+  {
+   "rolls": 12,
+   "accuseAt": 5,
+   "wronglyAccused": 0.036350022090587304,
+   "caught": 0.36847928556509657
+  },
+  {
+   "rolls": 30,
+   "accuseAt": 8,
+   "wronglyAccused": 0.11368680121359298,
+   "caught": 0.8332171044950626
+  },
+  {
+   "rolls": 30,
+   "accuseAt": 9,
+   "wronglyAccused": 0.05056555815377031,
+   "caught": 0.7139844474619528
+  },
+  {
+   "rolls": 30,
+   "accuseAt": 10,
+   "wronglyAccused": 0.019706283768967884,
+   "caught": 0.5682556444214839
+  }
+ ],
+ "tests": {
+  "t5_80": {
+   "rolls": 39,
+   "accuseAt": 11,
+   "wronglyAccused": 0.04950015200820477,
+   "caught": 0.8004909013977037
+  },
+  "t5_90": {
+   "rolls": 58,
+   "accuseAt": 15,
+   "wronglyAccused": 0.04996867234815061,
+   "caught": 0.9133754886166695
+  },
+  "t1_95": {
+   "rolls": 103,
+   "accuseAt": 27,
+   "wronglyAccused": 0.009399616536697453,
+   "caught": 0.9516165876911099
+  },
+  "t01_99": {
+   "rolls": 194,
+   "accuseAt": 50,
+   "wronglyAccused": 0.0008547465884316663,
+   "caught": 0.9907077186167376
+  },
+  "t001_999": {
+   "rolls": 305,
+   "accuseAt": 77,
+   "wronglyAccused": 0.0000913528247608438,
+   "caught": 0.9991100255676613
+  }
+ },
+ "towns": {
+  "cheaters500": {
+   "towns": 200,
+   "cheaters": 500,
+   "honestAccusedAvg": 25.015,
+   "cheatersCaughtAvg": 399.88,
+   "shareOfAccusedInnocentAvg": 0.058775232612585854,
+   "townsWhereMostAccusedInnocent": 0
+  },
+  "cheaters200": {
+   "towns": 200,
+   "cheaters": 200,
+   "honestAccusedAvg": 39.185,
+   "cheatersCaughtAvg": 160.1,
+   "shareOfAccusedInnocentAvg": 0.19599393915002503,
+   "townsWhereMostAccusedInnocent": 0
+  },
+  "cheaters100": {
+   "towns": 200,
+   "cheaters": 100,
+   "honestAccusedAvg": 45.625,
+   "cheatersCaughtAvg": 80.205,
+   "shareOfAccusedInnocentAvg": 0.36122877343972015,
+   "townsWhereMostAccusedInnocent": 0
+  },
+  "cheaters50": {
+   "towns": 200,
+   "cheaters": 50,
+   "honestAccusedAvg": 46.98,
+   "cheatersCaughtAvg": 40.195,
+   "shareOfAccusedInnocentAvg": 0.5369021244943929,
+   "townsWhereMostAccusedInnocent": 163
+  },
+  "cheaters10": {
+   "towns": 200,
+   "cheaters": 10,
+   "honestAccusedAvg": 50.03,
+   "cheatersCaughtAvg": 8.105,
+   "shareOfAccusedInnocentAvg": 0.8593253309913402,
+   "townsWhereMostAccusedInnocent": 200
+  }
+ },
+ "peeking": {
+  "honest": [
+   {
+    "maxRolls": 39,
+    "checksFromRoll": 5,
+    "pips": 100000,
+    "accusedShare": 0.13431,
+    "avgRollWhenAccused": 15.289702926066562
+   },
+   {
+    "maxRolls": 100,
+    "checksFromRoll": 5,
+    "pips": 100000,
+    "accusedShare": 0.18728,
+    "avgRollWhenAccused": 29.555478428022212
+   },
+   {
+    "maxRolls": 300,
+    "checksFromRoll": 5,
+    "pips": 100000,
+    "accusedShare": 0.24968,
+    "avgRollWhenAccused": 69.80907561678949
+   },
+   {
+    "maxRolls": 1000,
+    "checksFromRoll": 5,
+    "pips": 100000,
+    "accusedShare": 0.32244,
+    "avgRollWhenAccused": 178.58798536161765
+   }
+  ],
+  "cheater": [
+   {
+    "maxRolls": 39,
+    "checksFromRoll": 5,
+    "pips": 100000,
+    "accusedShare": 0.86088,
+    "avgRollWhenAccused": 15.210377752996934
+   }
+  ]
+ },
+ "subtle": [
+  {
+   "sixChance": 0.3333333333333333,
+   "label": "1 in 3",
+   "rolls": 39,
+   "accuseAt": 11,
+   "wronglyAccused": 0.04950015200820477,
+   "caught": 0.8004909013977037
+  },
+  {
+   "sixChance": 0.3,
+   "label": "30%",
+   "rolls": 62,
+   "accuseAt": 16,
+   "wronglyAccused": 0.04469931297931738,
+   "caught": 0.8034636468368629
+  },
+  {
+   "sixChance": 0.25,
+   "label": "1 in 4",
+   "rolls": 148,
+   "accuseAt": 33,
+   "wronglyAccused": 0.04584974368364528,
+   "caught": 0.802324591575812
+  },
+  {
+   "sixChance": 0.22,
+   "label": "22%",
+   "rolls": 336,
+   "accuseAt": 68,
+   "wronglyAccused": 0.04878655352663552,
+   "caught": 0.8001065903561874
+  },
+  {
+   "sixChance": 0.2,
+   "label": "1 in 5",
+   "rolls": 837,
+   "accuseAt": 158,
+   "wronglyAccused": 0.04923545992823265,
+   "caught": 0.80322376959691
+  },
+  {
+   "sixChance": 0.19,
+   "label": "19%",
+   "rolls": 1658,
+   "accuseAt": 302,
+   "wronglyAccused": 0.0498550376711754,
+   "caught": 0.8008212858324689
+  },
+  {
+   "sixChance": 0.18,
+   "label": "18%",
+   "rolls": 4980,
+   "accuseAt": 874,
+   "wronglyAccused": 0.04978915468898682,
+   "caught": 0.800533943967528
+  }
+ ],
+ "retest": {
+  "extraTests1": {
+   "totalRolls": 78,
+   "wronglyAccusedExact": 0.0024502650488353785,
+   "caughtExact": 0.6407856832205082,
+   "cheaters50": {
+    "honestAccusedAvg": 2.35,
+    "cheatersCaughtAvg": 31.54,
+    "shareOfAccusedInnocentAvg": 0.06823202972485874
+   },
+   "cheaters10": {
+    "honestAccusedAvg": 2.4,
+    "cheatersCaughtAvg": 6.405,
+    "shareOfAccusedInnocentAvg": 0.2623985181485182
+   }
+  },
+  "extraTests2": {
+   "totalRolls": 117,
+   "wronglyAccusedExact": 0.00012128849237774252,
+   "caughtExact": 0.512943109163928,
+   "cheaters50": {
+    "honestAccusedAvg": 0.115,
+    "cheatersCaughtAvg": 25.915,
+    "shareOfAccusedInnocentAvg": 0.004478063179354983
+   },
+   "cheaters10": {
+    "honestAccusedAvg": 0.135,
+    "cheatersCaughtAvg": 5.21,
+    "shareOfAccusedInnocentAvg": 0.023996031746031755
+   }
+  },
+  "oneLongTestSameRolls": {
+   "rolls": 78,
+   "accuseAt": 24,
+   "wronglyAccused": 0.00151487160109527,
+   "caught": 0.7228790428214422
+  }
+ },
+ "scorekeeping": {
+  "like5_80": {
+   "honest": {
+    "accusedShare": 0.04007,
+    "avgRolls": 21.027505,
+    "longest": 209,
+    "pointsForSix": 0.6931471805599453,
+    "pointsForMiss": -0.2231435513142097,
+    "accuseLine": 2.772588722239781,
+    "clearLine": -1.5581446180465497
+   },
+   "cheater": {
+    "accusedShare": 0.81952,
+    "avgRolls": 26.46465,
+    "longest": 241,
+    "pointsForSix": 0.6931471805599453,
+    "pointsForMiss": -0.2231435513142097,
+    "accuseLine": 2.772588722239781,
+    "clearLine": -1.5581446180465497
+   },
+   "fixedRolls": 39
+  },
+  "like1_95": {
+   "honest": {
+    "accusedShare": 0.007575,
+    "avgRolls": 43.09739,
+    "longest": 388,
+    "pointsForSix": 0.6931471805599453,
+    "pointsForMiss": -0.2231435513142097,
+    "accuseLine": 4.553876891600541,
+    "clearLine": -2.9856819377004893
+   },
+   "cheater": {
+    "accusedShare": 0.955605,
+    "avgRolls": 54.48644,
+    "longest": 405,
+    "pointsForSix": 0.6931471805599453,
+    "pointsForMiss": -0.2231435513142097,
+    "accuseLine": 4.553876891600541,
+    "clearLine": -2.9856819377004893
+   },
+   "fixedRolls": 103
+  },
+  "like01_99": {
+   "honest": {
+    "accusedShare": 0.000775,
+    "avgRolls": 66.76372,
+    "longest": 518,
+    "pointsForSix": 0.6931471805599453,
+    "pointsForMiss": -0.2231435513142097,
+    "accuseLine": 6.897704943128636,
+    "clearLine": -4.604169685654508
+   },
+   "cheater": {
+    "accusedShare": 0.99101,
+    "avgRolls": 85.797575,
+    "longest": 547,
+    "pointsForSix": 0.6931471805599453,
+    "pointsForMiss": -0.2231435513142097,
+    "accuseLine": 6.897704943128636,
+    "clearLine": -4.604169685654508
+   },
+   "fixedRolls": 194
+  },
+  "ratio": 3.1062837195053903
+ },
+ "storyCandidates": [
+  {
+   "seed": 424201,
+   "gus": {
+    "index": 689,
+    "tests": [
+     14,
+     8
+    ]
+   },
+   "firstTest": {
+    "accHonest": 42,
+    "accCheat": 42
+   },
+   "afterSecondTest": {
+    "accHonest": 2,
+    "accCheat": 34
+   },
+   "afterThirdTest": {
+    "accHonest": 1,
+    "accCheat": 25
+   },
+   "cheatersBelowGus": 30,
+   "luckiestCheater": 18,
+   "unluckiestCheater": 3
+  },
+  {
+   "seed": 424202,
+   "gus": {
+    "index": 840,
+    "tests": [
+     15,
+     7
+    ]
+   },
+   "firstTest": {
+    "accHonest": 48,
+    "accCheat": 43
+   },
+   "afterSecondTest": {
+    "accHonest": 0,
+    "accCheat": 32
+   },
+   "afterThirdTest": {
+    "accHonest": 0,
+    "accCheat": 23
+   },
+   "cheatersBelowGus": 32,
+   "luckiestCheater": 20,
+   "unluckiestCheater": 8
+  },
+  {
+   "seed": 424203,
+   "gus": {
+    "index": 577,
+    "tests": [
+     15,
+     9
+    ]
+   },
+   "firstTest": {
+    "accHonest": 49,
+    "accCheat": 39
+   },
+   "afterSecondTest": {
+    "accHonest": 3,
+    "accCheat": 30
+   },
+   "afterThirdTest": {
+    "accHonest": 0,
+    "accCheat": 27
+   },
+   "cheatersBelowGus": 32,
+   "luckiestCheater": 18,
+   "unluckiestCheater": 8
+  },
+  {
+   "seed": 424204,
+   "gus": {
+    "index": 378,
+    "tests": [
+     15,
+     5
+    ]
+   },
+   "firstTest": {
+    "accHonest": 47,
+    "accCheat": 41
+   },
+   "afterSecondTest": {
+    "accHonest": 3,
+    "accCheat": 29
+   },
+   "afterThirdTest": {
+    "accHonest": 0,
+    "accCheat": 27
+   },
+   "cheatersBelowGus": 36,
+   "luckiestCheater": 20,
+   "unluckiestCheater": 5
+  },
+  {
+   "seed": 424205,
+   "gus": {
+    "index": 179,
+    "tests": [
+     15,
+     6
+    ]
+   },
+   "firstTest": {
+    "accHonest": 50,
+    "accCheat": 39
+   },
+   "afterSecondTest": {
+    "accHonest": 2,
+    "accCheat": 34
+   },
+   "afterThirdTest": {
+    "accHonest": 0,
+    "accCheat": 23
+   },
+   "cheatersBelowGus": 38,
+   "luckiestCheater": 19,
+   "unluckiestCheater": 7
+  },
+  {
+   "seed": 424206,
+   "gus": {
+    "index": 984,
+    "tests": [
+     15,
+     7
+    ]
+   },
+   "firstTest": {
+    "accHonest": 59,
+    "accCheat": 37
+   },
+   "afterSecondTest": {
+    "accHonest": 1,
+    "accCheat": 29
+   },
+   "afterThirdTest": {
+    "accHonest": 0,
+    "accCheat": 22
+   },
+   "cheatersBelowGus": 37,
+   "luckiestCheater": 19,
+   "unluckiestCheater": 7
+  },
+  {
+   "seed": 424207,
+   "gus": {
+    "index": 169,
+    "tests": [
+     14,
+     8
+    ]
+   },
+   "firstTest": {
+    "accHonest": 55,
+    "accCheat": 34
+   },
+   "afterSecondTest": {
+    "accHonest": 3,
+    "accCheat": 26
+   },
+   "afterThirdTest": {
+    "accHonest": 1,
+    "accCheat": 22
+   },
+   "cheatersBelowGus": 24,
+   "luckiestCheater": 19,
+   "unluckiestCheater": 7
+  },
+  {
+   "seed": 424208,
+   "gus": {
+    "index": 661,
+    "tests": [
+     15,
+     4
+    ]
+   },
+   "firstTest": {
+    "accHonest": 52,
+    "accCheat": 42
+   },
+   "afterSecondTest": {
+    "accHonest": 4,
+    "accCheat": 33
+   },
+   "afterThirdTest": {
+    "accHonest": 0,
+    "accCheat": 26
+   },
+   "cheatersBelowGus": 33,
+   "luckiestCheater": 19,
+   "unluckiestCheater": 6
+  },
+  {
+   "seed": 424209,
+   "gus": {
+    "index": 662,
+    "tests": [
+     15,
+     9
+    ]
+   },
+   "firstTest": {
+    "accHonest": 46,
+    "accCheat": 35
+   },
+   "afterSecondTest": {
+    "accHonest": 4,
+    "accCheat": 30
+   },
+   "afterThirdTest": {
+    "accHonest": 1,
+    "accCheat": 28
+   },
+   "cheatersBelowGus": 39,
+   "luckiestCheater": 19,
+   "unluckiestCheater": 7
+  },
+  {
+   "seed": 424210,
+   "gus": {
+    "index": 548,
+    "tests": [
+     16,
+     6
+    ]
+   },
+   "firstTest": {
+    "accHonest": 39,
+    "accCheat": 39
+   },
+   "afterSecondTest": {
+    "accHonest": 1,
+    "accCheat": 29
+   },
+   "afterThirdTest": {
+    "accHonest": 0,
+    "accCheat": 22
+   },
+   "cheatersBelowGus": 43,
+   "luckiestCheater": 19,
+   "unluckiestCheater": 4
+  },
+  {
+   "seed": 424211,
+   "gus": {
+    "index": 435,
+    "tests": [
+     17,
+     5
+    ]
+   },
+   "firstTest": {
+    "accHonest": 44,
+    "accCheat": 38
+   },
+   "afterSecondTest": {
+    "accHonest": 1,
+    "accCheat": 26
+   },
+   "afterThirdTest": {
+    "accHonest": 0,
+    "accCheat": 21
+   },
+   "cheatersBelowGus": 46,
+   "luckiestCheater": 18,
+   "unluckiestCheater": 7
+  },
+  {
+   "seed": 424212,
+   "gus": {
+    "index": 998,
+    "tests": [
+     15,
+     11,
+     5
+    ]
+   },
+   "firstTest": {
+    "accHonest": 43,
+    "accCheat": 38
+   },
+   "afterSecondTest": {
+    "accHonest": 3,
+    "accCheat": 29
+   },
+   "afterThirdTest": {
+    "accHonest": 0,
+    "accCheat": 26
+   },
+   "cheatersBelowGus": 38,
+   "luckiestCheater": 21,
+   "unluckiestCheater": 2
+  },
+  {
+   "seed": 424213,
+   "gus": {
+    "index": 439,
+    "tests": [
+     15,
+     9
+    ]
+   },
+   "firstTest": {
+    "accHonest": 48,
+    "accCheat": 40
+   },
+   "afterSecondTest": {
+    "accHonest": 4,
+    "accCheat": 32
+   },
+   "afterThirdTest": {
+    "accHonest": 0,
+    "accCheat": 23
+   },
+   "cheatersBelowGus": 29,
+   "luckiestCheater": 21,
+   "unluckiestCheater": 6
+  },
+  {
+   "seed": 424214,
+   "gus": {
+    "index": 404,
+    "tests": [
+     15,
+     3
+    ]
+   },
+   "firstTest": {
+    "accHonest": 42,
+    "accCheat": 41
+   },
+   "afterSecondTest": {
+    "accHonest": 3,
+    "accCheat": 33
+   },
+   "afterThirdTest": {
+    "accHonest": 0,
+    "accCheat": 29
+   },
+   "cheatersBelowGus": 34,
+   "luckiestCheater": 20,
+   "unluckiestCheater": 7
+  },
+  {
+   "seed": 424215,
+   "gus": {
+    "index": 725,
+    "tests": [
+     14,
+     9
+    ]
+   },
+   "firstTest": {
+    "accHonest": 50,
+    "accCheat": 40
+   },
+   "afterSecondTest": {
+    "accHonest": 0,
+    "accCheat": 32
+   },
+   "afterThirdTest": {
+    "accHonest": 0,
+    "accCheat": 26
+   },
+   "cheatersBelowGus": 25,
+   "luckiestCheater": 20,
+   "unluckiestCheater": 8
+  },
+  {
+   "seed": 424216,
+   "gus": {
+    "index": 676,
+    "tests": [
+     16,
+     5
+    ]
+   },
+   "firstTest": {
+    "accHonest": 50,
+    "accCheat": 35
+   },
+   "afterSecondTest": {
+    "accHonest": 4,
+    "accCheat": 31
+   },
+   "afterThirdTest": {
+    "accHonest": 1,
+    "accCheat": 27
+   },
+   "cheatersBelowGus": 43,
+   "luckiestCheater": 19,
+   "unluckiestCheater": 6
+  },
+  {
+   "seed": 424217,
+   "gus": {
+    "index": 718,
+    "tests": [
+     14,
+     8
+    ]
+   },
+   "firstTest": {
+    "accHonest": 37,
+    "accCheat": 41
+   },
+   "afterSecondTest": {
+    "accHonest": 2,
+    "accCheat": 36
+   },
+   "afterThirdTest": {
+    "accHonest": 0,
+    "accCheat": 26
+   },
+   "cheatersBelowGus": 26,
+   "luckiestCheater": 21,
+   "unluckiestCheater": 6
+  },
+  {
+   "seed": 424218,
+   "gus": {
+    "index": 493,
+    "tests": [
+     16,
+     6
+    ]
+   },
+   "firstTest": {
+    "accHonest": 49,
+    "accCheat": 38
+   },
+   "afterSecondTest": {
+    "accHonest": 2,
+    "accCheat": 29
+   },
+   "afterThirdTest": {
+    "accHonest": 0,
+    "accCheat": 27
+   },
+   "cheatersBelowGus": 40,
+   "luckiestCheater": 18,
+   "unluckiestCheater": 7
+  },
+  {
+   "seed": 424219,
+   "gus": {
+    "index": 497,
+    "tests": [
+     16,
+     6
+    ]
+   },
+   "firstTest": {
+    "accHonest": 50,
+    "accCheat": 44
+   },
+   "afterSecondTest": {
+    "accHonest": 2,
+    "accCheat": 34
+   },
+   "afterThirdTest": {
+    "accHonest": 0,
+    "accCheat": 28
+   },
+   "cheatersBelowGus": 40,
+   "luckiestCheater": 19,
+   "unluckiestCheater": 7
+  },
+  {
+   "seed": 424220,
+   "gus": {
+    "index": 993,
+    "tests": [
+     15,
+     6
+    ]
+   },
+   "firstTest": {
+    "accHonest": 45,
+    "accCheat": 41
+   },
+   "afterSecondTest": {
+    "accHonest": 2,
+    "accCheat": 32
+   },
+   "afterThirdTest": {
+    "accHonest": 0,
+    "accCheat": 26
+   },
+   "cheatersBelowGus": 28,
+   "luckiestCheater": 22,
+   "unluckiestCheater": 8
+  },
+  {
+   "seed": 424221,
+   "gus": {
+    "index": 242,
+    "tests": [
+     14,
+     5
+    ]
+   },
+   "firstTest": {
+    "accHonest": 55,
+    "accCheat": 35
+   },
+   "afterSecondTest": {
+    "accHonest": 1,
+    "accCheat": 27
+   },
+   "afterThirdTest": {
+    "accHonest": 0,
+    "accCheat": 21
+   },
+   "cheatersBelowGus": 28,
+   "luckiestCheater": 19,
+   "unluckiestCheater": 6
+  },
+  {
+   "seed": 424222,
+   "gus": {
+    "index": 491,
+    "tests": [
+     14,
+     9
+    ]
+   },
+   "firstTest": {
+    "accHonest": 43,
+    "accCheat": 38
+   },
+   "afterSecondTest": {
+    "accHonest": 1,
+    "accCheat": 32
+   },
+   "afterThirdTest": {
+    "accHonest": 0,
+    "accCheat": 24
+   },
+   "cheatersBelowGus": 29,
+   "luckiestCheater": 22,
+   "unluckiestCheater": 7
+  },
+  {
+   "seed": 424223,
+   "gus": {
+    "index": 368,
+    "tests": [
+     14,
+     8
+    ]
+   },
+   "firstTest": {
+    "accHonest": 59,
+    "accCheat": 45
+   },
+   "afterSecondTest": {
+    "accHonest": 2,
+    "accCheat": 37
+   },
+   "afterThirdTest": {
+    "accHonest": 1,
+    "accCheat": 28
+   },
+   "cheatersBelowGus": 25,
+   "luckiestCheater": 20,
+   "unluckiestCheater": 6
+  },
+  {
+   "seed": 424224,
+   "gus": {
+    "index": 271,
+    "tests": [
+     16,
+     7
+    ]
+   },
+   "firstTest": {
+    "accHonest": 52,
+    "accCheat": 38
+   },
+   "afterSecondTest": {
+    "accHonest": 5,
+    "accCheat": 33
+   },
+   "afterThirdTest": {
+    "accHonest": 2,
+    "accCheat": 27
+   },
+   "cheatersBelowGus": 38,
+   "luckiestCheater": 20,
+   "unluckiestCheater": 6
+  },
+  {
+   "seed": 424225,
+   "gus": {
+    "index": 504,
+    "tests": [
+     16,
+     6
+    ]
+   },
+   "firstTest": {
+    "accHonest": 47,
+    "accCheat": 42
+   },
+   "afterSecondTest": {
+    "accHonest": 3,
+    "accCheat": 36
+   },
+   "afterThirdTest": {
+    "accHonest": 1,
+    "accCheat": 30
+   },
+   "cheatersBelowGus": 41,
+   "luckiestCheater": 25,
+   "unluckiestCheater": 6
+  },
+  {
+   "seed": 424226,
+   "gus": {
+    "index": 554,
+    "tests": [
+     15,
+     7
+    ]
+   },
+   "firstTest": {
+    "accHonest": 35,
+    "accCheat": 40
+   },
+   "afterSecondTest": {
+    "accHonest": 2,
+    "accCheat": 30
+   },
+   "afterThirdTest": {
+    "accHonest": 0,
+    "accCheat": 26
+   },
+   "cheatersBelowGus": 33,
+   "luckiestCheater": 20,
+   "unluckiestCheater": 7
+  },
+  {
+   "seed": 424227,
+   "gus": {
+    "index": 374,
+    "tests": [
+     14,
+     8
+    ]
+   },
+   "firstTest": {
+    "accHonest": 53,
+    "accCheat": 43
+   },
+   "afterSecondTest": {
+    "accHonest": 2,
+    "accCheat": 38
+   },
+   "afterThirdTest": {
+    "accHonest": 1,
+    "accCheat": 30
+   },
+   "cheatersBelowGus": 25,
+   "luckiestCheater": 22,
+   "unluckiestCheater": 7
+  },
+  {
+   "seed": 424228,
+   "gus": {
+    "index": 550,
+    "tests": [
+     15,
+     6
+    ]
+   },
+   "firstTest": {
+    "accHonest": 39,
+    "accCheat": 41
+   },
+   "afterSecondTest": {
+    "accHonest": 1,
+    "accCheat": 30
+   },
+   "afterThirdTest": {
+    "accHonest": 0,
+    "accCheat": 24
+   },
+   "cheatersBelowGus": 35,
+   "luckiestCheater": 19,
+   "unluckiestCheater": 5
+  },
+  {
+   "seed": 424229,
+   "gus": {
+    "index": 350,
+    "tests": [
+     13,
+     9
+    ]
+   },
+   "firstTest": {
+    "accHonest": 49,
+    "accCheat": 42
+   },
+   "afterSecondTest": {
+    "accHonest": 3,
+    "accCheat": 31
+   },
+   "afterThirdTest": {
+    "accHonest": 1,
+    "accCheat": 27
+   },
+   "cheatersBelowGus": 19,
+   "luckiestCheater": 20,
+   "unluckiestCheater": 4
+  },
+  {
+   "seed": 424230,
+   "gus": {
+    "index": 110,
+    "tests": [
+     15,
+     3
+    ]
+   },
+   "firstTest": {
+    "accHonest": 47,
+    "accCheat": 42
+   },
+   "afterSecondTest": {
+    "accHonest": 1,
+    "accCheat": 34
+   },
+   "afterThirdTest": {
+    "accHonest": 0,
+    "accCheat": 29
+   },
+   "cheatersBelowGus": 28,
+   "luckiestCheater": 22,
+   "unluckiestCheater": 6
+  },
+  {
+   "seed": 424231,
+   "gus": {
+    "index": 287,
+    "tests": [
+     15,
+     8
+    ]
+   },
+   "firstTest": {
+    "accHonest": 58,
+    "accCheat": 39
+   },
+   "afterSecondTest": {
+    "accHonest": 1,
+    "accCheat": 33
+   },
+   "afterThirdTest": {
+    "accHonest": 0,
+    "accCheat": 28
+   },
+   "cheatersBelowGus": 38,
+   "luckiestCheater": 20,
+   "unluckiestCheater": 7
+  },
+  {
+   "seed": 424232,
+   "gus": {
+    "index": 931,
+    "tests": [
+     17,
+     2
+    ]
+   },
+   "firstTest": {
+    "accHonest": 43,
+    "accCheat": 37
+   },
+   "afterSecondTest": {
+    "accHonest": 4,
+    "accCheat": 32
+   },
+   "afterThirdTest": {
+    "accHonest": 0,
+    "accCheat": 25
+   },
+   "cheatersBelowGus": 41,
+   "luckiestCheater": 20,
+   "unluckiestCheater": 7
+  },
+  {
+   "seed": 424233,
+   "gus": {
+    "index": 229,
+    "tests": [
+     14,
+     7
+    ]
+   },
+   "firstTest": {
+    "accHonest": 40,
+    "accCheat": 44
+   },
+   "afterSecondTest": {
+    "accHonest": 4,
+    "accCheat": 42
+   },
+   "afterThirdTest": {
+    "accHonest": 0,
+    "accCheat": 31
+   },
+   "cheatersBelowGus": 26,
+   "luckiestCheater": 19,
+   "unluckiestCheater": 6
+  },
+  {
+   "seed": 424234,
+   "gus": {
+    "index": 415,
+    "tests": [
+     16,
+     9
+    ]
+   },
+   "firstTest": {
+    "accHonest": 53,
+    "accCheat": 40
+   },
+   "afterSecondTest": {
+    "accHonest": 1,
+    "accCheat": 34
+   },
+   "afterThirdTest": {
+    "accHonest": 0,
+    "accCheat": 25
+   },
+   "cheatersBelowGus": 36,
+   "luckiestCheater": 22,
+   "unluckiestCheater": 7
+  },
+  {
+   "seed": 424235,
+   "gus": {
+    "index": 100,
+    "tests": [
+     15,
+     9
+    ]
+   },
+   "firstTest": {
+    "accHonest": 60,
+    "accCheat": 39
+   },
+   "afterSecondTest": {
+    "accHonest": 3,
+    "accCheat": 34
+   },
+   "afterThirdTest": {
+    "accHonest": 0,
+    "accCheat": 30
+   },
+   "cheatersBelowGus": 34,
+   "luckiestCheater": 19,
+   "unluckiestCheater": 6
+  },
+  {
+   "seed": 424236,
+   "gus": {
+    "index": 206,
+    "tests": [
+     14,
+     7
+    ]
+   },
+   "firstTest": {
+    "accHonest": 46,
+    "accCheat": 43
+   },
+   "afterSecondTest": {
+    "accHonest": 4,
+    "accCheat": 38
+   },
+   "afterThirdTest": {
+    "accHonest": 1,
+    "accCheat": 33
+   },
+   "cheatersBelowGus": 28,
+   "luckiestCheater": 20,
+   "unluckiestCheater": 8
+  },
+  {
+   "seed": 424237,
+   "gus": {
+    "index": 82,
+    "tests": [
+     14,
+     7
+    ]
+   },
+   "firstTest": {
+    "accHonest": 40,
+    "accCheat": 40
+   },
+   "afterSecondTest": {
+    "accHonest": 5,
+    "accCheat": 35
+   },
+   "afterThirdTest": {
+    "accHonest": 2,
+    "accCheat": 34
+   },
+   "cheatersBelowGus": 24,
+   "luckiestCheater": 18,
+   "unluckiestCheater": 6
+  },
+  {
+   "seed": 424238,
+   "gus": {
+    "index": 317,
+    "tests": [
+     15,
+     2
+    ]
+   },
+   "firstTest": {
+    "accHonest": 38,
+    "accCheat": 34
+   },
+   "afterSecondTest": {
+    "accHonest": 1,
+    "accCheat": 26
+   },
+   "afterThirdTest": {
+    "accHonest": 0,
+    "accCheat": 20
+   },
+   "cheatersBelowGus": 37,
+   "luckiestCheater": 20,
+   "unluckiestCheater": 6
+  },
+  {
+   "seed": 424239,
+   "gus": {
+    "index": 207,
+    "tests": [
+     14,
+     9
+    ]
+   },
+   "firstTest": {
+    "accHonest": 49,
+    "accCheat": 39
+   },
+   "afterSecondTest": {
+    "accHonest": 1,
+    "accCheat": 32
+   },
+   "afterThirdTest": {
+    "accHonest": 0,
+    "accCheat": 26
+   },
+   "cheatersBelowGus": 29,
+   "luckiestCheater": 19,
+   "unluckiestCheater": 6
+  },
+  {
+   "seed": 424240,
+   "gus": {
+    "index": 694,
+    "tests": [
+     15,
+     8
+    ]
+   },
+   "firstTest": {
+    "accHonest": 32,
+    "accCheat": 41
+   },
+   "afterSecondTest": {
+    "accHonest": 3,
+    "accCheat": 35
+   },
+   "afterThirdTest": {
+    "accHonest": 0,
+    "accCheat": 23
+   },
+   "cheatersBelowGus": 32,
+   "luckiestCheater": 22,
+   "unluckiestCheater": 5
+  },
+  {
+   "seed": 424241,
+   "gus": {
+    "index": 532,
+    "tests": [
+     14,
+     8
+    ]
+   },
+   "firstTest": {
+    "accHonest": 63,
+    "accCheat": 45
+   },
+   "afterSecondTest": {
+    "accHonest": 5,
+    "accCheat": 34
+   },
+   "afterThirdTest": {
+    "accHonest": 0,
+    "accCheat": 31
+   },
+   "cheatersBelowGus": 30,
+   "luckiestCheater": 22,
+   "unluckiestCheater": 6
+  },
+  {
+   "seed": 424242,
+   "gus": {
+    "index": 666,
+    "tests": [
+     15,
+     6
+    ]
+   },
+   "firstTest": {
+    "accHonest": 45,
+    "accCheat": 39
+   },
+   "afterSecondTest": {
+    "accHonest": 2,
+    "accCheat": 31
+   },
+   "afterThirdTest": {
+    "accHonest": 0,
+    "accCheat": 23
+   },
+   "cheatersBelowGus": 33,
+   "luckiestCheater": 20,
+   "unluckiestCheater": 7
+  },
+  {
+   "seed": 424243,
+   "gus": {
+    "index": 708,
+    "tests": [
+     14,
+     4
+    ]
+   },
+   "firstTest": {
+    "accHonest": 48,
+    "accCheat": 36
+   },
+   "afterSecondTest": {
+    "accHonest": 2,
+    "accCheat": 32
+   },
+   "afterThirdTest": {
+    "accHonest": 0,
+    "accCheat": 23
+   },
+   "cheatersBelowGus": 33,
+   "luckiestCheater": 18,
+   "unluckiestCheater": 6
+  },
+  {
+   "seed": 424244,
+   "gus": {
+    "index": 578,
+    "tests": [
+     14,
+     6
+    ]
+   },
+   "firstTest": {
+    "accHonest": 42,
+    "accCheat": 43
+   },
+   "afterSecondTest": {
+    "accHonest": 2,
+    "accCheat": 33
+   },
+   "afterThirdTest": {
+    "accHonest": 0,
+    "accCheat": 27
+   },
+   "cheatersBelowGus": 22,
+   "luckiestCheater": 22,
+   "unluckiestCheater": 7
+  },
+  {
+   "seed": 424245,
+   "gus": {
+    "index": 205,
+    "tests": [
+     14,
+     4
+    ]
+   },
+   "firstTest": {
+    "accHonest": 49,
+    "accCheat": 41
+   },
+   "afterSecondTest": {
+    "accHonest": 1,
+    "accCheat": 33
+   },
+   "afterThirdTest": {
+    "accHonest": 1,
+    "accCheat": 27
+   },
+   "cheatersBelowGus": 25,
+   "luckiestCheater": 18,
+   "unluckiestCheater": 7
+  },
+  {
+   "seed": 424246,
+   "gus": {
+    "index": 162,
+    "tests": [
+     14,
+     5
+    ]
+   },
+   "firstTest": {
+    "accHonest": 53,
+    "accCheat": 39
+   },
+   "afterSecondTest": {
+    "accHonest": 2,
+    "accCheat": 28
+   },
+   "afterThirdTest": {
+    "accHonest": 0,
+    "accCheat": 22
+   },
+   "cheatersBelowGus": 30,
+   "luckiestCheater": 20,
+   "unluckiestCheater": 5
+  },
+  {
+   "seed": 424247,
+   "gus": {
+    "index": 732,
+    "tests": [
+     15,
+     5
+    ]
+   },
+   "firstTest": {
+    "accHonest": 45,
+    "accCheat": 38
+   },
+   "afterSecondTest": {
+    "accHonest": 2,
+    "accCheat": 33
+   },
+   "afterThirdTest": {
+    "accHonest": 0,
+    "accCheat": 23
+   },
+   "cheatersBelowGus": 37,
+   "luckiestCheater": 20,
+   "unluckiestCheater": 8
+  },
+  {
+   "seed": 424248,
+   "gus": {
+    "index": 570,
+    "tests": [
+     15,
+     7
+    ]
+   },
+   "firstTest": {
+    "accHonest": 55,
+    "accCheat": 41
+   },
+   "afterSecondTest": {
+    "accHonest": 4,
+    "accCheat": 33
+   },
+   "afterThirdTest": {
+    "accHonest": 0,
+    "accCheat": 30
+   },
+   "cheatersBelowGus": 34,
+   "luckiestCheater": 20,
+   "unluckiestCheater": 7
+  },
+  {
+   "seed": 424249,
+   "gus": {
+    "index": 457,
+    "tests": [
+     14,
+     8
+    ]
+   },
+   "firstTest": {
+    "accHonest": 47,
+    "accCheat": 38
+   },
+   "afterSecondTest": {
+    "accHonest": 3,
+    "accCheat": 32
+   },
+   "afterThirdTest": {
+    "accHonest": 0,
+    "accCheat": 25
+   },
+   "cheatersBelowGus": 29,
+   "luckiestCheater": 20,
+   "unluckiestCheater": 6
+  },
+  {
+   "seed": 424250,
+   "gus": {
+    "index": 105,
+    "tests": [
+     15,
+     6
+    ]
+   },
+   "firstTest": {
+    "accHonest": 51,
+    "accCheat": 41
+   },
+   "afterSecondTest": {
+    "accHonest": 3,
+    "accCheat": 35
+   },
+   "afterThirdTest": {
+    "accHonest": 0,
+    "accCheat": 32
+   },
+   "cheatersBelowGus": 35,
+   "luckiestCheater": 18,
+   "unluckiestCheater": 8
+  },
+  {
+   "seed": 424251,
+   "gus": {
+    "index": 304,
+    "tests": [
+     15,
+     6
+    ]
+   },
+   "firstTest": {
+    "accHonest": 49,
+    "accCheat": 42
+   },
+   "afterSecondTest": {
+    "accHonest": 4,
+    "accCheat": 37
+   },
+   "afterThirdTest": {
+    "accHonest": 0,
+    "accCheat": 30
+   },
+   "cheatersBelowGus": 34,
+   "luckiestCheater": 18,
+   "unluckiestCheater": 8
+  },
+  {
+   "seed": 424252,
+   "gus": {
+    "index": 190,
+    "tests": [
+     15,
+     9
+    ]
+   },
+   "firstTest": {
+    "accHonest": 53,
+    "accCheat": 39
+   },
+   "afterSecondTest": {
+    "accHonest": 3,
+    "accCheat": 32
+   },
+   "afterThirdTest": {
+    "accHonest": 0,
+    "accCheat": 25
+   },
+   "cheatersBelowGus": 33,
+   "luckiestCheater": 18,
+   "unluckiestCheater": 5
+  },
+  {
+   "seed": 424253,
+   "gus": {
+    "index": 216,
+    "tests": [
+     15,
+     10
+    ]
+   },
+   "firstTest": {
+    "accHonest": 43,
+    "accCheat": 36
+   },
+   "afterSecondTest": {
+    "accHonest": 1,
+    "accCheat": 29
+   },
+   "afterThirdTest": {
+    "accHonest": 0,
+    "accCheat": 27
+   },
+   "cheatersBelowGus": 35,
+   "luckiestCheater": 21,
+   "unluckiestCheater": 6
+  },
+  {
+   "seed": 424254,
+   "gus": {
+    "index": 974,
+    "tests": [
+     15,
+     8
+    ]
+   },
+   "firstTest": {
+    "accHonest": 40,
+    "accCheat": 37
+   },
+   "afterSecondTest": {
+    "accHonest": 2,
+    "accCheat": 31
+   },
+   "afterThirdTest": {
+    "accHonest": 0,
+    "accCheat": 25
+   },
+   "cheatersBelowGus": 41,
+   "luckiestCheater": 18,
+   "unluckiestCheater": 6
+  },
+  {
+   "seed": 424255,
+   "gus": {
+    "index": 482,
+    "tests": [
+     14,
+     9
+    ]
+   },
+   "firstTest": {
+    "accHonest": 40,
+    "accCheat": 36
+   },
+   "afterSecondTest": {
+    "accHonest": 2,
+    "accCheat": 29
+   },
+   "afterThirdTest": {
+    "accHonest": 0,
+    "accCheat": 24
+   },
+   "cheatersBelowGus": 30,
+   "luckiestCheater": 19,
+   "unluckiestCheater": 8
+  },
+  {
+   "seed": 424256,
+   "gus": {
+    "index": 875,
+    "tests": [
+     15,
+     7
+    ]
+   },
+   "firstTest": {
+    "accHonest": 56,
+    "accCheat": 39
+   },
+   "afterSecondTest": {
+    "accHonest": 2,
+    "accCheat": 27
+   },
+   "afterThirdTest": {
+    "accHonest": 0,
+    "accCheat": 21
+   },
+   "cheatersBelowGus": 34,
+   "luckiestCheater": 19,
+   "unluckiestCheater": 6
+  },
+  {
+   "seed": 424257,
+   "gus": {
+    "index": 703,
+    "tests": [
+     17,
+     6
+    ]
+   },
+   "firstTest": {
+    "accHonest": 38,
+    "accCheat": 41
+   },
+   "afterSecondTest": {
+    "accHonest": 4,
+    "accCheat": 37
+   },
+   "afterThirdTest": {
+    "accHonest": 0,
+    "accCheat": 26
+   },
+   "cheatersBelowGus": 46,
+   "luckiestCheater": 18,
+   "unluckiestCheater": 7
+  },
+  {
+   "seed": 424258,
+   "gus": {
+    "index": 217,
+    "tests": [
+     14,
+     6
+    ]
+   },
+   "firstTest": {
+    "accHonest": 53,
+    "accCheat": 39
+   },
+   "afterSecondTest": {
+    "accHonest": 1,
+    "accCheat": 29
+   },
+   "afterThirdTest": {
+    "accHonest": 0,
+    "accCheat": 24
+   },
+   "cheatersBelowGus": 25,
+   "luckiestCheater": 20,
+   "unluckiestCheater": 7
+  },
+  {
+   "seed": 424259,
+   "gus": {
+    "index": 943,
+    "tests": [
+     14,
+     6
+    ]
+   },
+   "firstTest": {
+    "accHonest": 31,
+    "accCheat": 42
+   },
+   "afterSecondTest": {
+    "accHonest": 4,
+    "accCheat": 31
+   },
+   "afterThirdTest": {
+    "accHonest": 1,
+    "accCheat": 28
+   },
+   "cheatersBelowGus": 27,
+   "luckiestCheater": 19,
+   "unluckiestCheater": 9
+  },
+  {
+   "seed": 424260,
+   "gus": {
+    "index": 356,
+    "tests": [
+     18,
+     12,
+     6
+    ]
+   },
+   "firstTest": {
+    "accHonest": 49,
+    "accCheat": 42
+   },
+   "afterSecondTest": {
+    "accHonest": 4,
+    "accCheat": 39
+   },
+   "afterThirdTest": {
+    "accHonest": 1,
+    "accCheat": 31
+   },
+   "cheatersBelowGus": 47,
+   "luckiestCheater": 18,
+   "unluckiestCheater": 7
+  }
+ ],
+ "story": {
+  "seed": 424201,
+  "gus": {
+   "index": 689,
+   "tests": [
+    14,
+    8
+   ]
+  },
+  "firstTest": {
+   "accHonest": 42,
+   "accCheat": 42
+  },
+  "afterSecondTest": {
+   "accHonest": 2,
+   "accCheat": 34
+  },
+  "afterThirdTest": {
+   "accHonest": 1,
+   "accCheat": 25
+  },
+  "cheatersBelowGus": 30,
+  "luckiestCheater": 18,
+  "unluckiestCheater": 3
+ }
+}

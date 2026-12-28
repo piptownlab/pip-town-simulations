@@ -1,0 +1,124 @@
+{
+ "kinds": {
+  "spark": {
+   "ch": "3",
+   "appear": 100,
+   "vanish": 0.9,
+   "copy": 0
+  },
+  "puff": {
+   "ch": "7",
+   "appear": 2,
+   "vanish": 0.02,
+   "copy": 0
+  },
+  "stone": {
+   "ch": "5",
+   "appear": 0.1,
+   "vanish": 0.0002,
+   "copy": 0
+  },
+  "sprout": {
+   "ch": "6",
+   "appear": 0,
+   "vanish": 0.05,
+   "copy": 0.2
+  }
+ },
+ "spots": 1000,
+ "alone": {
+  "spark": {
+   "avg": 104.3954,
+   "napkin": 111.11111111111111,
+   "lasts": 1.1111111111111112,
+   "perDay": 100
+  },
+  "puff": {
+   "avg": 89.1112,
+   "napkin": 100,
+   "lasts": 50,
+   "perDay": 2
+  },
+  "stone": {
+   "avg": 349.1114,
+   "napkin": 500,
+   "lasts": 5000,
+   "perDay": 0.1
+  }
+ },
+ "story": {
+  "years": 50,
+  "day1": null,
+  "firstStoneDay": 7,
+  "stonesPassSparksDay": 1372,
+  "at50": {
+   "spark": 67,
+   "puff": 58,
+   "stone": 288,
+   "sprout": 0
+  },
+  "flintAliveAt50": false
+ },
+ "sprout": {
+  "tries": 5,
+  "lostAfterDays": [
+   67,
+   22,
+   34,
+   2
+  ],
+  "placedDay": 18375,
+  "at100": {
+   "spark": 18,
+   "puff": 6,
+   "stone": 135,
+   "sprout": 555
+  },
+  "daysTo100": 224,
+  "daysTo500": 0,
+  "familyAgeDays": 18125,
+  "oldestStoneDays": 36276,
+  "oldestSproutDays": 128,
+  "flintGoneDay": 6660,
+  "flintAgeAtEnd": 6653,
+  "stoneMin": 135,
+  "stoneAtPlace": 288
+ },
+ "line": {
+  "1": {
+   "fields": 200,
+   "alive": 0,
+   "avgCount": 0
+  },
+  "2": {
+   "fields": 200,
+   "alive": 65,
+   "avgCount": 294.10769230769233
+  },
+  "3": {
+   "fields": 200,
+   "alive": 116,
+   "avgCount": 573.1724137931035
+  },
+  "4": {
+   "fields": 200,
+   "alive": 138,
+   "avgCount": 691.4347826086956
+  },
+  "8": {
+   "fields": 200,
+   "alive": 160,
+   "avgCount": 851.7875
+  },
+  "0.5": {
+   "fields": 200,
+   "alive": 0,
+   "avgCount": 0
+  },
+  "1.5": {
+   "fields": 200,
+   "alive": 0,
+   "avgCount": 0
+  }
+ }
+}

@@ -1,0 +1,239 @@
+{
+ "meta": {
+  "date": "2026-12-23",
+  "N": 1000,
+  "towns": 100,
+  "gens": 300,
+  "lunchWorth": 3,
+  "lunchCost": 1,
+  "base": 10,
+  "lunchesPerPip": 4
+ },
+ "kind10": {
+  "towns": 100,
+  "won": 0,
+  "gone": 100,
+  "avgGenGone": 9.94,
+  "avgGenWon": null,
+  "sharedStart": 0.09999999999999981,
+  "sharedEnd": 0
+ },
+ "kind50": {
+  "towns": 100,
+  "won": 0,
+  "gone": 100,
+  "avgGenGone": 15.9,
+  "avgGenWon": null,
+  "sharedStart": 0.5,
+  "sharedEnd": 0
+ },
+ "kind90": {
+  "towns": 100,
+  "won": 0,
+  "gone": 100,
+  "avgGenGone": 25.18,
+  "avgGenWon": null,
+  "sharedStart": 0.9000000000000008,
+  "sharedEnd": 0
+ },
+ "hats10": {
+  "towns": 100,
+  "won": 100,
+  "gone": 0,
+  "avgGenGone": null,
+  "avgGenWon": 29.94,
+  "sharedStart": 0.0097,
+  "sharedEnd": 1
+ },
+ "hats1": {
+  "towns": 100,
+  "won": 33,
+  "gone": 67,
+  "avgGenGone": 25.761194029850746,
+  "avgGenWon": 78.96969696969697,
+  "sharedStart": 0.00008000000000000003,
+  "sharedEnd": 0.33
+ },
+ "hatsOne": {
+  "towns": 100,
+  "won": 3,
+  "gone": 97,
+  "avgGenGone": 4.804123711340206,
+  "avgGenWon": 97.33333333333333,
+  "sharedStart": 0,
+  "sharedEnd": 0.03
+ },
+ "hatsVsKind": {
+  "towns": 100,
+  "won": 100,
+  "gone": 0,
+  "avgGenGone": null,
+  "avgGenWon": 15.7,
+  "sharedStart": 0.9098775,
+  "sharedEnd": 1
+ },
+ "fakers10": {
+  "towns": 100,
+  "won": 99,
+  "gone": 1,
+  "avgGenGone": 5,
+  "avgGenWon": 39.292929292929294,
+  "sharedStart": 0.9899999999999985,
+  "sharedEnd": 0.01
+ },
+ "fakerOne": {
+  "towns": 100,
+  "won": 25,
+  "gone": 75,
+  "avgGenGone": 3.44,
+  "avgGenWon": 45.96,
+  "sharedStart": 0.9989999999999989,
+  "sharedEnd": 0.75
+ },
+ "story": {
+  "kindGoneAt": 8,
+  "hatsAllAt": 29,
+  "fakersAllAt": 38,
+  "hatsAt": {
+   "0": 100,
+   "10": 159,
+   "20": 570,
+   "30": 1000,
+   "40": 1000,
+   "50": 1000,
+   "75": 1000,
+   "100": 1000
+  },
+  "fakeAt": {
+   "0": 10,
+   "10": 80,
+   "20": 465,
+   "30": 984,
+   "40": 1000,
+   "50": 1000,
+   "75": 1000,
+   "100": 1000
+  },
+  "sharedHatsEnd": 1,
+  "sharedFakeStart": 0.99
+ },
+ "colours": {
+  "towns": 20,
+  "gens": 4000,
+  "colours": 5,
+  "mutation": 0.002,
+  "avgTakeovers": 0.75,
+  "minTakeovers": 0,
+  "maxTakeovers": 3,
+  "townsWithNone": 8,
+  "sharedAvg": 0.007447643570536821,
+  "timeSharingOver50": 0.0014981273408239699,
+  "timeSharingUnder10": 0.9935081148564295,
+  "sharingEras": 12,
+  "avgEraGens": 10,
+  "longestEraGens": 20
+ },
+ "coloursStory": {
+  "seed": 7008,
+  "takeovers": 3,
+  "sharedAvg": 0.014104244694132349,
+  "eras": [
+   10,
+   10
+  ]
+ },
+ "houses": {
+  "move0": {
+   "move": 0,
+   "towns": 100,
+   "avgKindEnd": 1000,
+   "kindGone": 0,
+   "kindAll": 100,
+   "toKindStart": 1
+  },
+  "move0.1": {
+   "move": 0.1,
+   "towns": 100,
+   "avgKindEnd": 1000,
+   "kindGone": 0,
+   "kindAll": 100,
+   "toKindStart": 0.6916499999999999
+  },
+  "move0.2": {
+   "move": 0.2,
+   "towns": 100,
+   "avgKindEnd": 1000,
+   "kindGone": 0,
+   "kindAll": 100,
+   "toKindStart": 0.4802500000000004
+  },
+  "move0.3": {
+   "move": 0.3,
+   "towns": 100,
+   "avgKindEnd": 0,
+   "kindGone": 100,
+   "kindAll": 0,
+   "toKindStart": 0.34272500000000006
+  },
+  "move0.4": {
+   "move": 0.4,
+   "towns": 100,
+   "avgKindEnd": 0,
+   "kindGone": 100,
+   "kindAll": 0,
+   "toKindStart": 0.24547499999999997
+  },
+  "move0.5": {
+   "move": 0.5,
+   "towns": 100,
+   "avgKindEnd": 0,
+   "kindGone": 100,
+   "kindAll": 0,
+   "toKindStart": 0.182275
+  },
+  "move0.6": {
+   "move": 0.6,
+   "towns": 100,
+   "avgKindEnd": 0,
+   "kindGone": 100,
+   "kindAll": 0,
+   "toKindStart": 0.14435000000000012
+  },
+  "move0.8": {
+   "move": 0.8,
+   "towns": 100,
+   "avgKindEnd": 0,
+   "kindGone": 100,
+   "kindAll": 0,
+   "toKindStart": 0.10447500000000001
+  },
+  "move1": {
+   "move": 1,
+   "towns": 100,
+   "avgKindEnd": 0,
+   "kindGone": 100,
+   "kindAll": 0,
+   "toKindStart": 0.10355000000000002
+  }
+ },
+ "houseFaker": {
+  "towns": 100,
+  "avgKindEnd": 1000,
+  "kindGone": 0,
+  "kindAll": 100,
+  "toKindStart": 1
+ },
+ "houseStory": {
+  "kindAt": {
+   "0": 100,
+   "5": 572,
+   "10": 948,
+   "15": 1000,
+   "20": 1000,
+   "30": 1000,
+   "50": 1000,
+   "100": 1000
+  },
+  "allAt": 13
+ }
+}

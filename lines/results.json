@@ -1,0 +1,169 @@
+{
+ "runs": 10000,
+ "lanes": {
+  "2": {
+   "random": {
+    "win": 50.7,
+    "wait": 295.8,
+    "beatNeighbors": 50.7
+   },
+   "shortest": {
+    "win": 69,
+    "wait": 268.6,
+    "beatNeighbors": 69
+   },
+   "fewestItems": {
+    "win": 74.8,
+    "wait": 256.7,
+    "beatNeighbors": 74.8
+   },
+   "best": {
+    "wait": 240.3
+   },
+   "lostPct": 31,
+   "avgLostBySec": 91.3
+  },
+  "3": {
+   "random": {
+    "win": 33.1,
+    "wait": 245.2,
+    "beatNeighbors": 44.3
+   },
+   "shortest": {
+    "win": 57.1,
+    "wait": 208.7,
+    "beatNeighbors": 66.7
+   },
+   "fewestItems": {
+    "win": 64.8,
+    "wait": 196.1,
+    "beatNeighbors": 73.2
+   },
+   "best": {
+    "wait": 175.7
+   },
+   "lostPct": 42.9,
+   "avgLostBySec": 76.9
+  },
+  "4": {
+   "random": {
+    "win": 24.4,
+    "wait": 217.6,
+    "beatNeighbors": 40.8
+   },
+   "shortest": {
+    "win": 50.3,
+    "wait": 175.5,
+    "beatNeighbors": 65.3
+   },
+   "fewestItems": {
+    "win": 58.5,
+    "wait": 162.2,
+    "beatNeighbors": 72.8
+   },
+   "best": {
+    "wait": 142.4
+   },
+   "lostPct": 49.7,
+   "avgLostBySec": 66.6
+  },
+  "6": {
+   "random": {
+    "win": 16.4,
+    "wait": 190.2,
+    "beatNeighbors": 38.9
+   },
+   "shortest": {
+    "win": 41.6,
+    "wait": 146,
+    "beatNeighbors": 66.2
+   },
+   "fewestItems": {
+    "win": 48.9,
+    "wait": 135.1,
+    "beatNeighbors": 72.4
+   },
+   "best": {
+    "wait": 114.1
+   },
+   "lostPct": 58.4,
+   "avgLostBySec": 54.7
+  },
+  "8": {
+   "random": {
+    "win": 12.4,
+    "wait": 175.5,
+    "beatNeighbors": 37.4
+   },
+   "shortest": {
+    "win": 37.1,
+    "wait": 129.3,
+    "beatNeighbors": 67.3
+   },
+   "fewestItems": {
+    "win": 43.3,
+    "wait": 118.4,
+    "beatNeighbors": 73.4
+   },
+   "best": {
+    "wait": 99.2
+   },
+   "lostPct": 62.9,
+   "avgLostBySec": 47.9
+  }
+ },
+ "hopping": {
+  "runs": 10000,
+  "rule": "every 20 s, hop to a neighbor lane if it has fewer people than are ahead of you",
+  "stayWait": 179.3,
+  "hopWait": 173.1,
+  "hopsPerTrip": 0.1,
+  "tripsWithHopPct": 9.5,
+  "hopHelpedPct": 82.8,
+  "hopHurtPct": 14.8,
+  "avgGainSec": 90.2,
+  "avgLossSec": 57.7
+ },
+ "snake": {
+  "days": 50,
+  "shoppersPerDay": 4000,
+  "lanes": {
+   "mean": 124.7,
+   "p90": 323,
+   "max": 912,
+   "passedPct": 34.2
+  },
+  "snake": {
+   "mean": 105.2,
+   "p90": 265.5,
+   "max": 563,
+   "passedPct": 0
+  }
+ },
+ "busy": {
+  "0.5": {
+   "lostPct": 53.8,
+   "avgWait": 95.2,
+   "avgLostBySec": 23.2,
+   "walkedStraightUpPct": 84.7
+  },
+  "0.7": {
+   "lostPct": 50.1,
+   "avgWait": 120,
+   "avgLostBySec": 41.3,
+   "walkedStraightUpPct": 61
+  },
+  "0.85": {
+   "lostPct": 50.3,
+   "avgWait": 177.4,
+   "avgLostBySec": 67.9,
+   "walkedStraightUpPct": 35.5
+  },
+  "0.95": {
+   "lostPct": 53.4,
+   "avgWait": 298.7,
+   "avgLostBySec": 106.6,
+   "walkedStraightUpPct": 18
+  }
+ }
+}

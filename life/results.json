@@ -1,0 +1,137 @@
+{
+ "rules": {
+  "spots": 1000,
+  "fullAt": 700,
+  "clumpChance": 0.002,
+  "clumpFallApart": 0.2,
+  "copierInClumps": 0.0002,
+  "copyChance": 0.1,
+  "fallApart": 0.02,
+  "mistake": 0.01
+ },
+ "nocopy": {
+  "days": 10000,
+  "maxClumps": 19,
+  "avgClumps": 7.9212,
+  "endClumps": 8
+ },
+ "ponds": {
+  "ponds": 1000,
+  "never": 0,
+  "firstMedian": 1714,
+  "firstMin": 1,
+  "firstMax": 17463,
+  "firstFamilyDied": 218,
+  "fillMedian": 441,
+  "fillMin": 307,
+  "fillMax": 588,
+  "totalMedian": 2543,
+  "falseStartsAvg": 0.398
+ },
+ "story": {
+  "seed": 20,
+  "falseStartDay": 2032,
+  "dotDay": 5401,
+  "falseStartMax": 1,
+  "falseStartGone": 2034,
+  "falseStartLasted": 2,
+  "day10": 5430,
+  "day100": 5564,
+  "dayFull": 5813,
+  "fillDays": 412,
+  "endDay": 40000,
+  "origGoneDay": 7913,
+  "origGoneAfterFull": 2100,
+  "kindsEver": 2130,
+  "end": {
+   "day": 39913,
+   "pop": 996,
+   "avgC": 0.8132841147923421,
+   "avgLife": 375.8963932356479,
+   "orig": 0,
+   "kinds": 37,
+   "best": 0.9,
+   "dotFam": 996
+  },
+  "after2000": {
+   "day": 7813,
+   "pop": 888,
+   "avgC": 0.16090206779030897,
+   "avgLife": 81.30524970260717,
+   "orig": 4,
+   "kinds": 32,
+   "best": 0.3629514829729086,
+   "dotFam": 888
+  },
+  "after10000": {
+   "day": 15813,
+   "pop": 982,
+   "avgC": 0.44979684012512855,
+   "avgLife": 138.01588197962636,
+   "orig": 0,
+   "kinds": 33,
+   "best": 0.6050237639983692,
+   "dotFam": 982
+  },
+  "startCopy": 0.1,
+  "startLife": 50,
+  "familiesFormed": 2,
+  "allDot": true
+ },
+ "mistakes": {
+  "never": {
+   "mu": 0,
+   "ponds": 6,
+   "days": 15000,
+   "deadPonds": 0,
+   "avgC": 0.09999999999999996,
+   "avgLife": 50.00000000000077,
+   "avgPop": 758.8333333333334
+  },
+  "1 in 1,000": {
+   "mu": 0.001,
+   "ponds": 6,
+   "days": 15000,
+   "deadPonds": 0,
+   "avgC": 0.37872734861309504,
+   "avgLife": 92.57419734238731,
+   "avgPop": 938.3333333333334
+  },
+  "1 in 100": {
+   "mu": 0.01,
+   "ponds": 6,
+   "days": 15000,
+   "deadPonds": 0,
+   "avgC": 0.6898203300816795,
+   "avgLife": 276.1601858011906,
+   "avgPop": 993
+  },
+  "1 in 10": {
+   "mu": 0.1,
+   "ponds": 6,
+   "days": 15000,
+   "deadPonds": 0,
+   "avgC": 0.8132940226573048,
+   "avgLife": 449.320844498206,
+   "avgPop": 997.5
+  },
+  "1 in 2": {
+   "mu": 0.5,
+   "ponds": 6,
+   "days": 15000,
+   "deadPonds": 0,
+   "avgC": 0.6882247568537904,
+   "avgLife": 412.21312116519977,
+   "avgPop": 997.6666666666666
+  },
+  "every copy": {
+   "mu": 1,
+   "ponds": 6,
+   "days": 15000,
+   "deadPonds": 0,
+   "avgC": 0.5389535517297753,
+   "avgLife": 359.8128233967927,
+   "avgPop": 995.3333333333334
+  }
+ }
+}

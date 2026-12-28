@@ -1,0 +1,136 @@
+{
+ "rule": {
+  "nudge": 0.1,
+  "gap": 0.05
+ },
+ "nell": {
+  "seed": 20,
+  "mistakes": 19,
+  "lastMistakeAt": 68,
+  "wrongInFirst20": 7,
+  "mistakesBy50": 15,
+  "dials": [
+   0.2,
+   0.21,
+   -0.2
+  ]
+ },
+ "thousand": {
+  "cells": 1000,
+  "berriesEach": 5000,
+  "mistakes": {
+   "min": 2,
+   "median": 49,
+   "max": 127
+  },
+  "lastMistake": {
+   "min": 4,
+   "median": 537,
+   "max": 5000
+  },
+  "perfectAfter1000": 666
+ },
+ "gapDial": {
+  "0.2": {
+   "cells": 300,
+   "medianMistakes": 20,
+   "medianLastMistake": 148,
+   "maxLastMistake": 98235
+  },
+  "0.1": {
+   "cells": 300,
+   "medianMistakes": 29,
+   "medianLastMistake": 199,
+   "maxLastMistake": 70696
+  },
+  "0.05": {
+   "cells": 300,
+   "medianMistakes": 52,
+   "medianLastMistake": 551,
+   "maxLastMistake": 90243
+  },
+  "0.02": {
+   "cells": 300,
+   "medianMistakes": 130,
+   "medianLastMistake": 2708,
+   "maxLastMistake": 99065
+  },
+  "0.01": {
+   "cells": 300,
+   "medianMistakes": 253,
+   "medianLastMistake": 6518,
+   "maxLastMistake": 99961
+  }
+ },
+ "noisy": {
+  "cells": 300,
+  "flip": 0.1,
+  "rightPer100": {
+   "min": 78.4,
+   "median": 82.9,
+   "max": 87.6
+  }
+ },
+ "nellX": {
+  "berries": 10000,
+  "mistakes": 4892,
+  "rightInLast1000": 516,
+  "rightPer100Overall": 51.1
+ },
+ "thousandX": {
+  "cells": 1000,
+  "rightPer100": {
+   "min": 45.4,
+   "median": 50.9,
+   "max": 57.5
+  },
+  "above75": 0
+ },
+ "bestLineX": 74.1,
+ "teams": {
+  "1": {
+   "teams": 200,
+   "berriesEach": 30000,
+   "medianRightPer100": 73.9,
+   "minRightPer100": 49.3,
+   "solved": 0
+  },
+  "2": {
+   "teams": 200,
+   "berriesEach": 30000,
+   "medianRightPer100": 75.7,
+   "minRightPer100": 69.7,
+   "solved": 0
+  },
+  "3": {
+   "teams": 200,
+   "berriesEach": 30000,
+   "medianRightPer100": 100,
+   "minRightPer100": 72.9,
+   "solved": 138
+  },
+  "4": {
+   "teams": 200,
+   "berriesEach": 30000,
+   "medianRightPer100": 100,
+   "minRightPer100": 73.4,
+   "solved": 187
+  },
+  "8": {
+   "teams": 200,
+   "berriesEach": 30000,
+   "medianRightPer100": 100,
+   "minRightPer100": 100,
+   "solved": 200
+  }
+ },
+ "nellTeam": {
+  "seed": 20,
+  "helpers": 3,
+  "rightPer100": 100,
+  "at1000": 73.3,
+  "at5000": 99.8,
+  "at30000": 100,
+  "first100At": 2250
+ }
+}

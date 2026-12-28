@@ -1,0 +1,1234 @@
+{
+ "meta": {
+  "date": "2026-12-23",
+  "N": 1000,
+  "note": "habit 1 = jumps for anyone, 2 = jumps only for a sibling; c = chance the jumper drowns; a jump always saves the fallen Pip"
+ },
+ "strangers": {
+  "towns": 100,
+  "jumpersWin": 0,
+  "jumpersGone": 100,
+  "avgJumperShare": 0,
+  "avgGenGone": 9.63,
+  "avgGenWin": null,
+  "maxGenGone": 21,
+  "maxGenWin": -1
+ },
+ "brothers": {
+  "towns": 100,
+  "jumpersWin": 99,
+  "jumpersGone": 1,
+  "avgJumperShare": 0.99,
+  "avgGenGone": 18,
+  "avgGenWin": 70.17171717171718,
+  "maxGenGone": 18,
+  "maxGenWin": 122
+ },
+ "grid": {
+  "stranger": [
+   {
+    "risk": 0.05,
+    "towns": 40,
+    "jumpersWin": 0,
+    "jumpersGone": 40,
+    "avgJumperShare": 0,
+    "avgGenGone": 47.8,
+    "avgGenWin": null,
+    "maxGenGone": 144,
+    "maxGenWin": -1
+   },
+   {
+    "risk": 0.1,
+    "towns": 40,
+    "jumpersWin": 0,
+    "jumpersGone": 40,
+    "avgJumperShare": 0,
+    "avgGenGone": 26.225,
+    "avgGenWin": null,
+    "maxGenGone": 57,
+    "maxGenWin": -1
+   },
+   {
+    "risk": 0.15,
+    "towns": 40,
+    "jumpersWin": 0,
+    "jumpersGone": 40,
+    "avgJumperShare": 0,
+    "avgGenGone": 19.2,
+    "avgGenWin": null,
+    "maxGenGone": 41,
+    "maxGenWin": -1
+   },
+   {
+    "risk": 0.2,
+    "towns": 40,
+    "jumpersWin": 0,
+    "jumpersGone": 40,
+    "avgJumperShare": 0,
+    "avgGenGone": 15.5,
+    "avgGenWin": null,
+    "maxGenGone": 25,
+    "maxGenWin": -1
+   },
+   {
+    "risk": 0.25,
+    "towns": 40,
+    "jumpersWin": 0,
+    "jumpersGone": 40,
+    "avgJumperShare": 0,
+    "avgGenGone": 11.425,
+    "avgGenWin": null,
+    "maxGenGone": 20,
+    "maxGenWin": -1
+   },
+   {
+    "risk": 0.3,
+    "towns": 40,
+    "jumpersWin": 0,
+    "jumpersGone": 40,
+    "avgJumperShare": 0,
+    "avgGenGone": 10.55,
+    "avgGenWin": null,
+    "maxGenGone": 18,
+    "maxGenWin": -1
+   },
+   {
+    "risk": 0.35,
+    "towns": 40,
+    "jumpersWin": 0,
+    "jumpersGone": 40,
+    "avgJumperShare": 0,
+    "avgGenGone": 9.875,
+    "avgGenWin": null,
+    "maxGenGone": 16,
+    "maxGenWin": -1
+   },
+   {
+    "risk": 0.4,
+    "towns": 40,
+    "jumpersWin": 0,
+    "jumpersGone": 40,
+    "avgJumperShare": 0,
+    "avgGenGone": 8.1,
+    "avgGenWin": null,
+    "maxGenGone": 14,
+    "maxGenWin": -1
+   },
+   {
+    "risk": 0.45,
+    "towns": 40,
+    "jumpersWin": 0,
+    "jumpersGone": 40,
+    "avgJumperShare": 0,
+    "avgGenGone": 7.175,
+    "avgGenWin": null,
+    "maxGenGone": 11,
+    "maxGenWin": -1
+   },
+   {
+    "risk": 0.5,
+    "towns": 40,
+    "jumpersWin": 0,
+    "jumpersGone": 40,
+    "avgJumperShare": 0,
+    "avgGenGone": 6.95,
+    "avgGenWin": null,
+    "maxGenGone": 12,
+    "maxGenWin": -1
+   },
+   {
+    "risk": 0.55,
+    "towns": 40,
+    "jumpersWin": 0,
+    "jumpersGone": 40,
+    "avgJumperShare": 0,
+    "avgGenGone": 5.2,
+    "avgGenWin": null,
+    "maxGenGone": 9,
+    "maxGenWin": -1
+   },
+   {
+    "risk": 0.6,
+    "towns": 40,
+    "jumpersWin": 0,
+    "jumpersGone": 40,
+    "avgJumperShare": 0,
+    "avgGenGone": 5.2,
+    "avgGenWin": null,
+    "maxGenGone": 8,
+    "maxGenWin": -1
+   },
+   {
+    "risk": 0.7,
+    "towns": 40,
+    "jumpersWin": 0,
+    "jumpersGone": 40,
+    "avgJumperShare": 0,
+    "avgGenGone": 4.2,
+    "avgGenWin": null,
+    "maxGenGone": 7,
+    "maxGenWin": -1
+   },
+   {
+    "risk": 0.8,
+    "towns": 40,
+    "jumpersWin": 0,
+    "jumpersGone": 40,
+    "avgJumperShare": 0,
+    "avgGenGone": 3.4,
+    "avgGenWin": null,
+    "maxGenGone": 5,
+    "maxGenWin": -1
+   },
+   {
+    "risk": 0.9,
+    "towns": 40,
+    "jumpersWin": 0,
+    "jumpersGone": 40,
+    "avgJumperShare": 0,
+    "avgGenGone": 2.9,
+    "avgGenWin": null,
+    "maxGenGone": 5,
+    "maxGenWin": -1
+   },
+   {
+    "risk": 1,
+    "towns": 40,
+    "jumpersWin": 0,
+    "jumpersGone": 40,
+    "avgJumperShare": 0,
+    "avgGenGone": 1.975,
+    "avgGenWin": null,
+    "maxGenGone": 2,
+    "maxGenWin": -1
+   }
+  ],
+  "half": [
+   {
+    "risk": 0.05,
+    "towns": 40,
+    "jumpersWin": 40,
+    "jumpersGone": 0,
+    "avgJumperShare": 1,
+    "avgGenGone": null,
+    "avgGenWin": 69.8,
+    "maxGenGone": -1,
+    "maxGenWin": 119
+   },
+   {
+    "risk": 0.1,
+    "towns": 40,
+    "jumpersWin": 40,
+    "jumpersGone": 0,
+    "avgJumperShare": 1,
+    "avgGenGone": null,
+    "avgGenWin": 82.625,
+    "maxGenGone": -1,
+    "maxGenWin": 122
+   },
+   {
+    "risk": 0.15,
+    "towns": 40,
+    "jumpersWin": 40,
+    "jumpersGone": 0,
+    "avgJumperShare": 1,
+    "avgGenGone": null,
+    "avgGenWin": 115.225,
+    "maxGenGone": -1,
+    "maxGenWin": 180
+   },
+   {
+    "risk": 0.2,
+    "towns": 40,
+    "jumpersWin": 33,
+    "jumpersGone": 7,
+    "avgJumperShare": 0.825,
+    "avgGenGone": 44.57142857142857,
+    "avgGenWin": 214.5151515151515,
+    "maxGenGone": 92,
+    "maxGenWin": 391
+   },
+   {
+    "risk": 0.25,
+    "towns": 40,
+    "jumpersWin": 0,
+    "jumpersGone": 36,
+    "avgJumperShare": 0.027174999999999994,
+    "avgGenGone": 104.94444444444444,
+    "avgGenWin": null,
+    "maxGenGone": 339,
+    "maxGenWin": -1
+   },
+   {
+    "risk": 0.3,
+    "towns": 40,
+    "jumpersWin": 0,
+    "jumpersGone": 40,
+    "avgJumperShare": 0,
+    "avgGenGone": 33.5,
+    "avgGenWin": null,
+    "maxGenGone": 100,
+    "maxGenWin": -1
+   },
+   {
+    "risk": 0.35,
+    "towns": 40,
+    "jumpersWin": 0,
+    "jumpersGone": 40,
+    "avgJumperShare": 0,
+    "avgGenGone": 22.25,
+    "avgGenWin": null,
+    "maxGenGone": 47,
+    "maxGenWin": -1
+   },
+   {
+    "risk": 0.4,
+    "towns": 40,
+    "jumpersWin": 0,
+    "jumpersGone": 40,
+    "avgJumperShare": 0,
+    "avgGenGone": 18.1,
+    "avgGenWin": null,
+    "maxGenGone": 38,
+    "maxGenWin": -1
+   },
+   {
+    "risk": 0.45,
+    "towns": 40,
+    "jumpersWin": 0,
+    "jumpersGone": 40,
+    "avgJumperShare": 0,
+    "avgGenGone": 14.275,
+    "avgGenWin": null,
+    "maxGenGone": 27,
+    "maxGenWin": -1
+   },
+   {
+    "risk": 0.5,
+    "towns": 40,
+    "jumpersWin": 0,
+    "jumpersGone": 40,
+    "avgJumperShare": 0,
+    "avgGenGone": 10.775,
+    "avgGenWin": null,
+    "maxGenGone": 36,
+    "maxGenWin": -1
+   },
+   {
+    "risk": 0.55,
+    "towns": 40,
+    "jumpersWin": 0,
+    "jumpersGone": 40,
+    "avgJumperShare": 0,
+    "avgGenGone": 9.625,
+    "avgGenWin": null,
+    "maxGenGone": 21,
+    "maxGenWin": -1
+   },
+   {
+    "risk": 0.6,
+    "towns": 40,
+    "jumpersWin": 0,
+    "jumpersGone": 40,
+    "avgJumperShare": 0,
+    "avgGenGone": 6.975,
+    "avgGenWin": null,
+    "maxGenGone": 12,
+    "maxGenWin": -1
+   },
+   {
+    "risk": 0.7,
+    "towns": 40,
+    "jumpersWin": 0,
+    "jumpersGone": 40,
+    "avgJumperShare": 0,
+    "avgGenGone": 6.25,
+    "avgGenWin": null,
+    "maxGenGone": 15,
+    "maxGenWin": -1
+   },
+   {
+    "risk": 0.8,
+    "towns": 40,
+    "jumpersWin": 0,
+    "jumpersGone": 40,
+    "avgJumperShare": 0,
+    "avgGenGone": 5.15,
+    "avgGenWin": null,
+    "maxGenGone": 12,
+    "maxGenWin": -1
+   },
+   {
+    "risk": 0.9,
+    "towns": 40,
+    "jumpersWin": 0,
+    "jumpersGone": 40,
+    "avgJumperShare": 0,
+    "avgGenGone": 4.1,
+    "avgGenWin": null,
+    "maxGenGone": 9,
+    "maxGenWin": -1
+   },
+   {
+    "risk": 1,
+    "towns": 40,
+    "jumpersWin": 0,
+    "jumpersGone": 40,
+    "avgJumperShare": 0,
+    "avgGenGone": 2.925,
+    "avgGenWin": null,
+    "maxGenGone": 5,
+    "maxGenWin": -1
+   }
+  ],
+  "sib": [
+   {
+    "risk": 0.05,
+    "towns": 40,
+    "jumpersWin": 40,
+    "jumpersGone": 0,
+    "avgJumperShare": 1,
+    "avgGenGone": null,
+    "avgGenWin": 30.2,
+    "maxGenGone": -1,
+    "maxGenWin": 46
+   },
+   {
+    "risk": 0.1,
+    "towns": 40,
+    "jumpersWin": 40,
+    "jumpersGone": 0,
+    "avgJumperShare": 1,
+    "avgGenGone": null,
+    "avgGenWin": 34.9,
+    "maxGenGone": -1,
+    "maxGenWin": 47
+   },
+   {
+    "risk": 0.15,
+    "towns": 40,
+    "jumpersWin": 40,
+    "jumpersGone": 0,
+    "avgJumperShare": 1,
+    "avgGenGone": null,
+    "avgGenWin": 38.75,
+    "maxGenGone": -1,
+    "maxGenWin": 59
+   },
+   {
+    "risk": 0.2,
+    "towns": 40,
+    "jumpersWin": 40,
+    "jumpersGone": 0,
+    "avgJumperShare": 1,
+    "avgGenGone": null,
+    "avgGenWin": 43.775,
+    "maxGenGone": -1,
+    "maxGenWin": 65
+   },
+   {
+    "risk": 0.25,
+    "towns": 40,
+    "jumpersWin": 40,
+    "jumpersGone": 0,
+    "avgJumperShare": 1,
+    "avgGenGone": null,
+    "avgGenWin": 50.8,
+    "maxGenGone": -1,
+    "maxGenWin": 80
+   },
+   {
+    "risk": 0.3,
+    "towns": 40,
+    "jumpersWin": 40,
+    "jumpersGone": 0,
+    "avgJumperShare": 1,
+    "avgGenGone": null,
+    "avgGenWin": 59.875,
+    "maxGenGone": -1,
+    "maxGenWin": 86
+   },
+   {
+    "risk": 0.35,
+    "towns": 40,
+    "jumpersWin": 40,
+    "jumpersGone": 0,
+    "avgJumperShare": 1,
+    "avgGenGone": null,
+    "avgGenWin": 76.725,
+    "maxGenGone": -1,
+    "maxGenWin": 122
+   },
+   {
+    "risk": 0.4,
+    "towns": 40,
+    "jumpersWin": 39,
+    "jumpersGone": 1,
+    "avgJumperShare": 0.975,
+    "avgGenGone": 61,
+    "avgGenWin": 108.02564102564102,
+    "maxGenGone": 61,
+    "maxGenWin": 185
+   },
+   {
+    "risk": 0.45,
+    "towns": 40,
+    "jumpersWin": 36,
+    "jumpersGone": 3,
+    "avgJumperShare": 0.924925,
+    "avgGenGone": 36.333333333333336,
+    "avgGenWin": 195,
+    "maxGenGone": 51,
+    "maxGenWin": 351
+   },
+   {
+    "risk": 0.5,
+    "towns": 40,
+    "jumpersWin": 0,
+    "jumpersGone": 36,
+    "avgJumperShare": 0.037475,
+    "avgGenGone": 85.52777777777777,
+    "avgGenWin": null,
+    "maxGenGone": 310,
+    "maxGenWin": -1
+   },
+   {
+    "risk": 0.55,
+    "towns": 40,
+    "jumpersWin": 0,
+    "jumpersGone": 40,
+    "avgJumperShare": 0,
+    "avgGenGone": 29.35,
+    "avgGenWin": null,
+    "maxGenGone": 81,
+    "maxGenWin": -1
+   },
+   {
+    "risk": 0.6,
+    "towns": 40,
+    "jumpersWin": 0,
+    "jumpersGone": 40,
+    "avgJumperShare": 0,
+    "avgGenGone": 17.775,
+    "avgGenWin": null,
+    "maxGenGone": 42,
+    "maxGenWin": -1
+   },
+   {
+    "risk": 0.7,
+    "towns": 40,
+    "jumpersWin": 0,
+    "jumpersGone": 40,
+    "avgJumperShare": 0,
+    "avgGenGone": 10.275,
+    "avgGenWin": null,
+    "maxGenGone": 24,
+    "maxGenWin": -1
+   },
+   {
+    "risk": 0.8,
+    "towns": 40,
+    "jumpersWin": 0,
+    "jumpersGone": 40,
+    "avgJumperShare": 0,
+    "avgGenGone": 7.975,
+    "avgGenWin": null,
+    "maxGenGone": 17,
+    "maxGenWin": -1
+   },
+   {
+    "risk": 0.9,
+    "towns": 40,
+    "jumpersWin": 0,
+    "jumpersGone": 40,
+    "avgJumperShare": 0,
+    "avgGenGone": 5.35,
+    "avgGenWin": null,
+    "maxGenGone": 14,
+    "maxGenWin": -1
+   },
+   {
+    "risk": 1,
+    "towns": 40,
+    "jumpersWin": 0,
+    "jumpersGone": 40,
+    "avgJumperShare": 0,
+    "avgGenGone": 3.725,
+    "avgGenWin": null,
+    "maxGenGone": 11,
+    "maxGenWin": -1
+   }
+  ],
+  "twin": [
+   {
+    "risk": 0.05,
+    "towns": 40,
+    "jumpersWin": 40,
+    "jumpersGone": 0,
+    "avgJumperShare": 1,
+    "avgGenGone": null,
+    "avgGenWin": 14.175,
+    "maxGenGone": -1,
+    "maxGenWin": 20
+   },
+   {
+    "risk": 0.1,
+    "towns": 40,
+    "jumpersWin": 40,
+    "jumpersGone": 0,
+    "avgJumperShare": 1,
+    "avgGenGone": null,
+    "avgGenWin": 15.175,
+    "maxGenGone": -1,
+    "maxGenWin": 20
+   },
+   {
+    "risk": 0.15,
+    "towns": 40,
+    "jumpersWin": 40,
+    "jumpersGone": 0,
+    "avgJumperShare": 1,
+    "avgGenGone": null,
+    "avgGenWin": 15.375,
+    "maxGenGone": -1,
+    "maxGenWin": 21
+   },
+   {
+    "risk": 0.2,
+    "towns": 40,
+    "jumpersWin": 40,
+    "jumpersGone": 0,
+    "avgJumperShare": 1,
+    "avgGenGone": null,
+    "avgGenWin": 16.125,
+    "maxGenGone": -1,
+    "maxGenWin": 20
+   },
+   {
+    "risk": 0.25,
+    "towns": 40,
+    "jumpersWin": 40,
+    "jumpersGone": 0,
+    "avgJumperShare": 1,
+    "avgGenGone": null,
+    "avgGenWin": 17.45,
+    "maxGenGone": -1,
+    "maxGenWin": 23
+   },
+   {
+    "risk": 0.3,
+    "towns": 40,
+    "jumpersWin": 40,
+    "jumpersGone": 0,
+    "avgJumperShare": 1,
+    "avgGenGone": null,
+    "avgGenWin": 17.75,
+    "maxGenGone": -1,
+    "maxGenWin": 23
+   },
+   {
+    "risk": 0.35,
+    "towns": 40,
+    "jumpersWin": 40,
+    "jumpersGone": 0,
+    "avgJumperShare": 1,
+    "avgGenGone": null,
+    "avgGenWin": 18.675,
+    "maxGenGone": -1,
+    "maxGenWin": 24
+   },
+   {
+    "risk": 0.4,
+    "towns": 40,
+    "jumpersWin": 40,
+    "jumpersGone": 0,
+    "avgJumperShare": 1,
+    "avgGenGone": null,
+    "avgGenWin": 20.9,
+    "maxGenGone": -1,
+    "maxGenWin": 29
+   },
+   {
+    "risk": 0.45,
+    "towns": 40,
+    "jumpersWin": 40,
+    "jumpersGone": 0,
+    "avgJumperShare": 1,
+    "avgGenGone": null,
+    "avgGenWin": 21.725,
+    "maxGenGone": -1,
+    "maxGenWin": 29
+   },
+   {
+    "risk": 0.5,
+    "towns": 40,
+    "jumpersWin": 40,
+    "jumpersGone": 0,
+    "avgJumperShare": 1,
+    "avgGenGone": null,
+    "avgGenWin": 24.15,
+    "maxGenGone": -1,
+    "maxGenWin": 34
+   },
+   {
+    "risk": 0.55,
+    "towns": 40,
+    "jumpersWin": 40,
+    "jumpersGone": 0,
+    "avgJumperShare": 1,
+    "avgGenGone": null,
+    "avgGenWin": 25.525,
+    "maxGenGone": -1,
+    "maxGenWin": 35
+   },
+   {
+    "risk": 0.6,
+    "towns": 40,
+    "jumpersWin": 40,
+    "jumpersGone": 0,
+    "avgJumperShare": 1,
+    "avgGenGone": null,
+    "avgGenWin": 28.425,
+    "maxGenGone": -1,
+    "maxGenWin": 40
+   },
+   {
+    "risk": 0.7,
+    "towns": 40,
+    "jumpersWin": 40,
+    "jumpersGone": 0,
+    "avgJumperShare": 1,
+    "avgGenGone": null,
+    "avgGenWin": 36.725,
+    "maxGenGone": -1,
+    "maxGenWin": 60
+   },
+   {
+    "risk": 0.8,
+    "towns": 40,
+    "jumpersWin": 39,
+    "jumpersGone": 1,
+    "avgJumperShare": 0.975,
+    "avgGenGone": 7,
+    "avgGenWin": 50.07692307692308,
+    "maxGenGone": 7,
+    "maxGenWin": 74
+   },
+   {
+    "risk": 0.9,
+    "towns": 40,
+    "jumpersWin": 33,
+    "jumpersGone": 7,
+    "avgJumperShare": 0.825,
+    "avgGenGone": 7.428571428571429,
+    "avgGenWin": 101.72727272727273,
+    "maxGenGone": 11,
+    "maxGenWin": 177
+   },
+   {
+    "risk": 1,
+    "towns": 40,
+    "jumpersWin": 0,
+    "jumpersGone": 40,
+    "avgJumperShare": 0,
+    "avgGenGone": 25.4,
+    "avgGenWin": null,
+    "maxGenGone": 168,
+    "maxGenWin": -1
+   }
+  ]
+ },
+ "mix": {
+  "risk0.15": {
+   "anyone": {
+    "towns": 100,
+    "jumpersWin": 100,
+    "jumpersGone": 0,
+    "avgJumperShare": 1,
+    "avgGenGone": null,
+    "avgGenWin": 111.09,
+    "maxGenGone": -1,
+    "maxGenWin": 212
+   },
+   "siblingsOnly": {
+    "towns": 100,
+    "jumpersWin": 100,
+    "jumpersGone": 0,
+    "avgJumperShare": 1,
+    "avgGenGone": null,
+    "avgGenWin": 58.41,
+    "maxGenGone": -1,
+    "maxGenWin": 100
+   }
+  },
+  "risk0.20": {
+   "anyone": {
+    "towns": 100,
+    "jumpersWin": 95,
+    "jumpersGone": 5,
+    "avgJumperShare": 0.95,
+    "avgGenGone": 38,
+    "avgGenWin": 206.2842105263158,
+    "maxGenGone": 50,
+    "maxGenWin": 386
+   },
+   "siblingsOnly": {
+    "towns": 100,
+    "jumpersWin": 100,
+    "jumpersGone": 0,
+    "avgJumperShare": 1,
+    "avgGenGone": null,
+    "avgGenWin": 63.61,
+    "maxGenGone": -1,
+    "maxGenWin": 94
+   }
+  },
+  "risk0.30": {
+   "anyone": {
+    "towns": 100,
+    "jumpersWin": 0,
+    "jumpersGone": 100,
+    "avgJumperShare": 0,
+    "avgGenGone": 35.57,
+    "avgGenWin": null,
+    "maxGenGone": 95,
+    "maxGenWin": -1
+   },
+   "siblingsOnly": {
+    "towns": 100,
+    "jumpersWin": 100,
+    "jumpersGone": 0,
+    "avgJumperShare": 1,
+    "avgGenGone": null,
+    "avgGenWin": 92.64,
+    "maxGenGone": -1,
+    "maxGenWin": 134
+   }
+  },
+  "risk0.33": {
+   "anyone": {
+    "towns": 100,
+    "jumpersWin": 0,
+    "jumpersGone": 100,
+    "avgJumperShare": 0,
+    "avgGenGone": 26.06,
+    "avgGenWin": null,
+    "maxGenGone": 70,
+    "maxGenWin": -1
+   },
+   "siblingsOnly": {
+    "towns": 100,
+    "jumpersWin": 100,
+    "jumpersGone": 0,
+    "avgJumperShare": 1,
+    "avgGenGone": null,
+    "avgGenWin": 108.14,
+    "maxGenGone": -1,
+    "maxGenWin": 176
+   }
+  },
+  "risk0.40": {
+   "anyone": {
+    "towns": 100,
+    "jumpersWin": 0,
+    "jumpersGone": 100,
+    "avgJumperShare": 0,
+    "avgGenGone": 17.84,
+    "avgGenWin": null,
+    "maxGenGone": 48,
+    "maxGenWin": -1
+   },
+   "siblingsOnly": {
+    "towns": 100,
+    "jumpersWin": 92,
+    "jumpersGone": 8,
+    "avgJumperShare": 0.92,
+    "avgGenGone": 34.625,
+    "avgGenWin": 171.19565217391303,
+    "maxGenGone": 72,
+    "maxGenWin": 253
+   }
+  },
+  "pickyInvadesKind": {
+   "towns": 100,
+   "pickyWin": 100,
+   "pickyGone": 0,
+   "avgPickyShare": 1
+  },
+  "threeWay": {
+   "towns": 100,
+   "avgShare": [
+    0,
+    0,
+    1
+   ],
+   "winner": [
+    0,
+    0,
+    100
+   ]
+  }
+ },
+ "raft": {
+  "k1": {
+   "saved": 1,
+   "N": 1000,
+   "towns": 100,
+   "jumpersWin": 0,
+   "jumpersGone": 100,
+   "avgJumperShare": 0,
+   "avgGenGone": 4.07,
+   "avgGenWin": null,
+   "maxGenGone": 10,
+   "maxGenWin": -1
+  },
+  "k2": {
+   "saved": 2,
+   "N": 999,
+   "towns": 100,
+   "jumpersWin": 0,
+   "jumpersGone": 97,
+   "avgJumperShare": 0.011971971971971973,
+   "avgGenGone": 23.711340206185568,
+   "avgGenWin": null,
+   "maxGenGone": 316,
+   "maxGenWin": -1
+  },
+  "k3": {
+   "saved": 3,
+   "N": 1000,
+   "towns": 100,
+   "jumpersWin": 87,
+   "jumpersGone": 13,
+   "avgJumperShare": 0.87,
+   "avgGenGone": 4.461538461538462,
+   "avgGenWin": 39.97701149425287,
+   "maxGenGone": 9,
+   "maxGenWin": 64
+  },
+  "k4": {
+   "saved": 4,
+   "N": 1000,
+   "towns": 100,
+   "jumpersWin": 95,
+   "jumpersGone": 5,
+   "avgJumperShare": 0.95,
+   "avgGenGone": 2.6,
+   "avgGenWin": 24.768421052631577,
+   "maxGenGone": 4,
+   "maxGenWin": 37
+  },
+  "k5": {
+   "saved": 5,
+   "N": 1002,
+   "towns": 100,
+   "jumpersWin": 97,
+   "jumpersGone": 3,
+   "avgJumperShare": 0.97,
+   "avgGenGone": 1.6666666666666667,
+   "avgGenWin": 19.917525773195877,
+   "maxGenGone": 2,
+   "maxGenWin": 31
+  },
+  "k2long": {
+   "towns": 100,
+   "jumpersWin": 2,
+   "jumpersGone": 98,
+   "avgJumperShare": 0.02,
+   "avgGenGone": 20.448979591836736,
+   "avgGenWin": 743,
+   "maxGenGone": 148,
+   "maxGenWin": 862
+  }
+ },
+ "drowned": {
+  "allWatchers": 500,
+  "allJumpers": 168.98
+ },
+ "story": {
+  "strangers": {
+   "seed": 11000,
+   "start": 106,
+   "lostAt": 7,
+   "fixAt": null,
+   "at": {
+    "1": 70,
+    "2": 54,
+    "3": 28,
+    "5": 20,
+    "10": 0,
+    "20": 0,
+    "30": 0,
+    "50": 0,
+    "100": 0,
+    "200": 0,
+    "400": 0
+   }
+  },
+  "brothers": {
+   "seed": 12000,
+   "start": 107,
+   "lostAt": null,
+   "fixAt": 122,
+   "at": {
+    "1": 81,
+    "2": 104,
+    "3": 136,
+    "5": 187,
+    "10": 249,
+    "20": 500,
+    "30": 744,
+    "50": 996,
+    "100": 992,
+    "200": 1000,
+    "400": 1000
+   }
+  },
+  "half13": {
+   "seed": 20333,
+   "start": 106,
+   "lostAt": 44,
+   "fixAt": null,
+   "at": {
+    "1": 74,
+    "2": 62,
+    "3": 56,
+    "5": 89,
+    "10": 63,
+    "20": 67,
+    "30": 35,
+    "50": 0,
+    "100": 0,
+    "200": 0,
+    "400": 0
+   }
+  },
+  "half15": {
+   "seed": 20150,
+   "start": 95,
+   "lostAt": null,
+   "fixAt": 107,
+   "at": {
+    "1": 66,
+    "2": 87,
+    "3": 82,
+    "5": 128,
+    "10": 141,
+    "20": 239,
+    "30": 498,
+    "50": 679,
+    "100": 992,
+    "200": 1000,
+    "400": 1000
+   }
+  },
+  "mixAnyone": {
+   "seed": 31000,
+   "start": 95,
+   "lostAt": 25,
+   "fixAt": null,
+   "at": {
+    "1": 67,
+    "2": 60,
+    "3": 46,
+    "5": 75,
+    "10": 56,
+    "20": 17,
+    "30": 0,
+    "50": 0,
+    "100": 0,
+    "200": 0,
+    "400": 0
+   }
+  },
+  "mixPicky": {
+   "seed": 32000,
+   "start": 95,
+   "lostAt": null,
+   "fixAt": 116,
+   "at": {
+    "1": 84,
+    "2": 81,
+    "3": 76,
+    "5": 96,
+    "10": 106,
+    "20": 171,
+    "30": 394,
+    "50": 718,
+    "100": 993,
+    "200": 1000,
+    "400": 1000
+   }
+  },
+  "threeWay": {
+   "seed": 34000,
+   "start": 641,
+   "lostAt": null,
+   "fixAt": 69,
+   "at": {
+    "1": 594,
+    "2": 575,
+    "3": 566,
+    "5": 561,
+    "10": 521,
+    "20": 696,
+    "30": 780,
+    "50": 971,
+    "100": 1000,
+    "200": 1000,
+    "400": 1000
+   }
+  },
+  "raft1": {
+   "seed": 40100,
+   "start": 94,
+   "lostAt": 7,
+   "fixAt": null,
+   "at": {
+    "1": 11,
+    "2": 17,
+    "3": 14,
+    "5": 6,
+    "10": 0,
+    "20": 0,
+    "30": 0,
+    "50": 0,
+    "100": 0,
+    "200": 0,
+    "400": 0
+   }
+  },
+  "raft2": {
+   "seed": 40200,
+   "start": 105,
+   "lostAt": 4,
+   "fixAt": null,
+   "at": {
+    "1": 11,
+    "2": 4,
+    "3": 5,
+    "5": 0,
+    "10": 0,
+    "20": 0,
+    "30": 0,
+    "50": 0,
+    "100": 0,
+    "200": 0,
+    "400": 0
+   }
+  },
+  "raft3": {
+   "seed": 40300,
+   "start": 121,
+   "lostAt": null,
+   "fixAt": 33,
+   "at": {
+    "1": 44,
+    "2": 100,
+    "3": 162,
+    "5": 271,
+    "10": 610,
+    "20": 919,
+    "30": 982,
+    "50": 1000,
+    "100": 1000,
+    "200": 1000,
+    "400": 1000
+   }
+  },
+  "sib60": {
+   "seed": 20600,
+   "start": 105,
+   "lostAt": 17,
+   "fixAt": null,
+   "at": {
+    "1": 52,
+    "2": 42,
+    "3": 44,
+    "5": 40,
+    "10": 10,
+    "20": 0,
+    "30": 0,
+    "50": 0,
+    "100": 0,
+    "200": 0,
+    "400": 0
+   }
+  },
+  "sib40": {
+   "seed": 20400,
+   "start": 96,
+   "lostAt": null,
+   "fixAt": 107,
+   "at": {
+    "1": 68,
+    "2": 83,
+    "3": 104,
+    "5": 133,
+    "10": 201,
+    "20": 420,
+    "30": 646,
+    "50": 905,
+    "100": 974,
+    "200": 1000,
+    "400": 1000
+   }
+  }
+ },
+ "fooled": [
+  {
+   "fooledChance": 0,
+   "towns": 100,
+   "pickyWin": 99,
+   "pickyGone": 1
+  },
+  {
+   "fooledChance": 0.1,
+   "towns": 100,
+   "pickyWin": 98,
+   "pickyGone": 2
+  },
+  {
+   "fooledChance": 0.2,
+   "towns": 100,
+   "pickyWin": 91,
+   "pickyGone": 9
+  },
+  {
+   "fooledChance": 0.3,
+   "towns": 100,
+   "pickyWin": 76,
+   "pickyGone": 24
+  },
+  {
+   "fooledChance": 0.4,
+   "towns": 100,
+   "pickyWin": 45,
+   "pickyGone": 47
+  },
+  {
+   "fooledChance": 0.5,
+   "towns": 100,
+   "pickyWin": 0,
+   "pickyGone": 95
+  },
+  {
+   "fooledChance": 0.6,
+   "towns": 100,
+   "pickyWin": 0,
+   "pickyGone": 100
+  },
+  {
+   "fooledChance": 0.8,
+   "towns": 100,
+   "pickyWin": 0,
+   "pickyGone": 100
+  },
+  {
+   "fooledChance": 1,
+   "towns": 100,
+   "pickyWin": 0,
+   "pickyGone": 100
+  }
+ ]
+}

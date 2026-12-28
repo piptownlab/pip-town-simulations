@@ -1,0 +1,112 @@
+{
+ "rule": {
+  "hit": 0.5,
+  "throwsEach": 100,
+  "convincing": "about 1 in 20 by luck",
+  "looks": {
+   "from": 20,
+   "step": 10,
+   "to": 200
+  },
+  "measures": 10,
+  "excuses": 5,
+  "studies": 10000,
+  "leadNeededAt100": 12
+ },
+ "honest": {
+  "wins": 531,
+  "per100": 5.3,
+  "first1000": 58
+ },
+ "peek": {
+  "wins": 1818,
+  "per100": 18.2,
+  "first1000": 189
+ },
+ "measures": {
+  "wins": 4039,
+  "per100": 40.4,
+  "first1000": 394
+ },
+ "excuses": {
+  "wins": 1800,
+  "per100": 18,
+  "first1000": 168
+ },
+ "all": {
+  "wins": 9984,
+  "per100": 99.8,
+  "first1000": 999
+ },
+ "peekMeasures": {
+  "wins": 8755,
+  "per100": 87.5,
+  "first1000": 885
+ },
+ "measuresDial": {
+  "1": 5.2,
+  "2": 9.8,
+  "3": 15.7,
+  "5": 23.6,
+  "10": 42,
+  "20": 65.6
+ },
+ "peekDial": {
+  "1": {
+   "looks": 181,
+   "per100": 24.2
+  },
+  "5": {
+   "looks": 37,
+   "per100": 21.5
+  },
+  "10": {
+   "looks": 19,
+   "per100": 19.4
+  },
+  "20": {
+   "looks": 10,
+   "per100": 16.7
+  },
+  "45": {
+   "looks": 5,
+   "per100": 14.3
+  },
+  "90": {
+   "looks": 3,
+   "per100": 10.8
+  },
+  "180": {
+   "looks": 2,
+   "per100": 8.8
+  }
+ },
+ "drawer": {
+  "sages": 1000,
+  "studiesEach": 20,
+  "withAtLeastOne": 643,
+  "avgWins": 0.98
+ },
+ "repeat": {
+  "firstWins": 9983,
+  "heldUp": 526,
+  "heldPer100OfAll": 5.3,
+  "heldPer100OfWins": 5.3
+ },
+ "real": {
+  "100": 18,
+  "400": 40.2,
+  "1000": 72.8,
+  "2000": 93.7
+ },
+ "story": {
+  "seed": 581,
+  "stop": 120,
+  "hatAt100": 49,
+  "noAt100": 47,
+  "hatAtStop": 65,
+  "noAtStop": 51,
+  "hatAt200": 102,
+  "noAt200": 99
+ }
+}

@@ -1,0 +1,209 @@
+{
+ "meta": {
+  "date": "2026-12-23",
+  "N": 1000,
+  "gens": 300,
+  "towns": 100,
+  "note": "p = chance a baby is a son, carried by every Pip, used by mums; mutation sd 0.02"
+ },
+ "from10": {
+  "towns": 100,
+  "sonsShareLast50": 0.4984440000000002,
+  "min": 0.47181999999999996,
+  "max": 0.51534,
+  "adultMaleShare": 0.4984440000000002,
+  "gensToNearHalf": 74.57,
+  "reached": 100
+ },
+ "from90": {
+  "towns": 100,
+  "sonsShareLast50": 0.4982217999999998,
+  "min": 0.47548,
+  "max": 0.52016,
+  "adultMaleShare": 0.4982217999999998,
+  "gensToNearHalf": 60.87,
+  "reached": 100
+ },
+ "from50": {
+  "towns": 100,
+  "sonsShareLast50": 0.4976206000000001,
+  "min": 0.47468,
+  "max": 0.5145199999999999,
+  "adultMaleShare": 0.4976206000000001,
+  "gensToNearHalf": 0,
+  "reached": 100
+ },
+ "from02": {
+  "towns": 100,
+  "sonsShareLast50": 0.49786620000000015,
+  "min": 0.47165999999999997,
+  "max": 0.52384,
+  "adultMaleShare": 0.49786620000000015,
+  "gensToNearHalf": 78.78,
+  "reached": 100
+ },
+ "cost2": {
+  "towns": 100,
+  "sonsShareLast50": 0.3320974,
+  "min": 0.31602000000000013,
+  "max": 0.34646,
+  "adultMaleShare": 0.3320974,
+  "gensToNearHalf": 0,
+  "reached": 100
+ },
+ "cost3": {
+  "towns": 100,
+  "sonsShareLast50": 0.24944220000000009,
+  "min": 0.23326000000000005,
+  "max": 0.26759999999999995,
+  "adultMaleShare": 0.24944220000000009,
+  "gensToNearHalf": 0,
+  "reached": 99
+ },
+ "top10": {
+  "towns": 100,
+  "sonsShareLast50": 0.4970192,
+  "min": 0.4542400000000001,
+  "max": 0.5460600000000002,
+  "adultMaleShare": 0.4970192,
+  "gensToNearHalf": 83.39,
+  "reached": 100
+ },
+ "top1": {
+  "towns": 100,
+  "sonsShareLast50": 0.4471066000000002,
+  "min": 0.15124000000000004,
+  "max": 0.6033200000000002,
+  "adultMaleShare": 0.4471066000000002,
+  "gensToNearHalf": 142.32631578947368,
+  "reached": 95
+ },
+ "sonDie": {
+  "towns": 100,
+  "sonsShareLast50": 0.4971416000000002,
+  "min": 0.4693400000000002,
+  "max": 0.51696,
+  "adultMaleShare": 0.33079041341936594,
+  "gensToNearHalf": 0.01,
+  "reached": 100
+ },
+ "story": {
+  "seed": 1007,
+  "detail": {
+   "males": 114,
+   "females": 886,
+   "kidsPerMale": 8.771929824561404,
+   "kidsPerFemale": 1.1286681715575622,
+   "maxKidsOneMale": 17,
+   "maxKidsOneFemale": 6
+  },
+  "sonsAt": {
+   "0": 114,
+   "5": 110,
+   "10": 104,
+   "20": 183,
+   "30": 264,
+   "40": 292,
+   "50": 402,
+   "75": 430,
+   "100": 460,
+   "150": 481,
+   "200": 470,
+   "300": 467
+  },
+  "firstNear500": 87
+ },
+ "story90": {
+  "sonsAt": {
+   "0": 908,
+   "10": 842,
+   "20": 764,
+   "50": 576,
+   "100": 512,
+   "300": 464
+  }
+ },
+ "storyTop10": {
+  "detail": {
+   "males": 91,
+   "females": 909,
+   "kidsPerMale": 10.989010989010989,
+   "kidsPerFemale": 1.1001100110011002,
+   "maxKidsOneMale": 128,
+   "maxKidsOneFemale": 5
+  }
+ },
+ "grand": {
+  "s0.1": {
+   "sonsShare": 0.1,
+   "males": 100,
+   "females": 900,
+   "K": 4,
+   "allSons": 40.174,
+   "allDaughters": 4.453,
+   "half": 22.156
+  },
+  "s0.25": {
+   "sonsShare": 0.25,
+   "males": 250,
+   "females": 750,
+   "K": 4,
+   "allSons": 15.999,
+   "allDaughters": 5.313,
+   "half": 10.754
+  },
+  "s0.5": {
+   "sonsShare": 0.5,
+   "males": 500,
+   "females": 500,
+   "K": 4,
+   "allSons": 7.9935,
+   "allDaughters": 7.917,
+   "half": 8.071
+  },
+  "s0.75": {
+   "sonsShare": 0.75,
+   "males": 750,
+   "females": 250,
+   "K": 4,
+   "allSons": 5.312,
+   "allDaughters": 16.031,
+   "half": 10.767
+  },
+  "s0.9": {
+   "sonsShare": 0.9,
+   "males": 900,
+   "females": 100,
+   "K": 4,
+   "allSons": 4.458,
+   "allDaughters": 40.11,
+   "half": 22.2875
+  }
+ },
+ "islands": [
+  {
+   "sonsShare": 0.1,
+   "pop": [
+    100,
+    360,
+    1296,
+    4666,
+    16798,
+    60473,
+    217703
+   ]
+  },
+  {
+   "sonsShare": 0.5,
+   "pop": [
+    100,
+    200,
+    400,
+    800,
+    1600,
+    3200,
+    6400
+   ]
+  }
+ ]
+}

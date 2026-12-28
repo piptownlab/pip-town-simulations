@@ -1,0 +1,141 @@
+{
+ "rules": {
+  "split": 0.1
+ },
+ "uno": {
+  "seed": 4,
+  "hit": {
+   "2": 4,
+   "10": 21,
+   "100": 47,
+   "1000": 70,
+   "10000": 95,
+   "100000": 119,
+   "500000": 135,
+   "1000000": 143,
+   "1000000000": 215
+  },
+  "dayBefore": 982985,
+  "weekBefore": 554593,
+  "atHalfTime": 1244,
+  "halfTimeDay": 72,
+  "firstSplitDay": 4,
+  "millionToBillionDays": 72,
+  "thousandToMillionDays": 73,
+  "halfToFullDays": 8,
+  "doublingDays": 7.272540897341713,
+  "doublingsToMillion": 19.931568569324174,
+  "napkinDays": 144.9531475685807,
+  "popAtBillionDay": 1034227330
+ },
+ "meadows": {
+  "meadows": 1000,
+  "toTen": {
+   "min": 10,
+   "median": 28,
+   "max": 75
+  },
+  "toMillion": {
+   "min": 129,
+   "median": 149,
+   "max": 198
+  },
+  "thousandToMillion": {
+   "min": 71,
+   "median": 72,
+   "max": 74
+  },
+  "tenToThousand": {
+   "min": 40,
+   "median": 49,
+   "max": 67
+  },
+  "corrTenVsMillion": 0.9614321326378288,
+  "spreadToTen": 65,
+  "spreadToMillion": 69,
+  "spreadThousandToMillion": 3
+ },
+ "rates": {
+  "day": 149,
+  "0.05": {
+   "atDay": 933,
+   "daysToMillion": 293
+  },
+  "0.09": {
+   "atDay": 269650,
+   "daysToMillion": 165
+  },
+  "0.1": {
+   "atDay": 1223844,
+   "daysToMillion": 147
+  },
+  "0.11": {
+   "atDay": 4103328,
+   "daysToMillion": 136
+  },
+  "0.12": {
+   "atDay": 16229865,
+   "daysToMillion": 125
+  },
+  "0.2": {
+   "atDay": 534514727876,
+   "daysToMillion": 77
+  }
+ },
+ "deaths": {
+  "0": {
+   "founders": 1000,
+   "diedOut": 0,
+   "reachedMillion": 1000,
+   "stillSmallAfter6000Days": 0,
+   "daysToMillion": {
+    "min": 128,
+    "median": 149,
+    "max": 226
+   }
+  },
+  "0.02": {
+   "founders": 1000,
+   "diedOut": 196,
+   "reachedMillion": 804,
+   "stillSmallAfter6000Days": 0,
+   "daysToMillion": {
+    "min": 160,
+    "median": 186,
+    "max": 281
+   }
+  },
+  "0.05": {
+   "founders": 1000,
+   "diedOut": 540,
+   "reachedMillion": 460,
+   "stillSmallAfter6000Days": 0,
+   "daysToMillion": {
+    "min": 256,
+    "median": 308,
+    "max": 485
+   }
+  },
+  "0.08": {
+   "founders": 1000,
+   "diedOut": 879,
+   "reachedMillion": 121,
+   "stillSmallAfter6000Days": 0,
+   "daysToMillion": {
+    "min": 876,
+    "median": 1012,
+    "max": 1322
+   }
+  },
+  "0.1": {
+   "founders": 1000,
+   "diedOut": 1000,
+   "reachedMillion": 0,
+   "stillSmallAfter6000Days": 0,
+   "daysToMillion": null
+  }
+ },
+ "unoWithDeaths": {
+  "days": 295
+ }
+}

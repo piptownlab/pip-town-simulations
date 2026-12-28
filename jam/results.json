@@ -1,0 +1,586 @@
+{
+ "density": {
+  "10": {
+   "tap": {
+    "density": 10,
+    "startKmh": 101.6,
+    "endMeanKmh": 101.6,
+    "endMinKmh": 101.6,
+    "stops": 0,
+    "jam": false,
+    "flowPerHour": 1016
+   },
+   "noTap": {
+    "density": 10,
+    "startKmh": 101.6,
+    "endMeanKmh": 101.6,
+    "endMinKmh": 101.6,
+    "stops": 0,
+    "jam": false,
+    "flowPerHour": 1016
+   }
+  },
+  "15": {
+   "tap": {
+    "density": 15,
+    "startKmh": 93.4,
+    "endMeanKmh": 93.4,
+    "endMinKmh": 93.4,
+    "stops": 0,
+    "jam": false,
+    "flowPerHour": 1401
+   },
+   "noTap": {
+    "density": 15,
+    "startKmh": 93.4,
+    "endMeanKmh": 93.4,
+    "endMinKmh": 93.4,
+    "stops": 0,
+    "jam": false,
+    "flowPerHour": 1401
+   }
+  },
+  "20": {
+   "tap": {
+    "density": 20,
+    "startKmh": 82.7,
+    "endMeanKmh": 82.7,
+    "endMinKmh": 82.7,
+    "stops": 0,
+    "jam": false,
+    "flowPerHour": 1654
+   },
+   "noTap": {
+    "density": 20,
+    "startKmh": 82.7,
+    "endMeanKmh": 82.7,
+    "endMinKmh": 82.7,
+    "stops": 0,
+    "jam": false,
+    "flowPerHour": 1654
+   }
+  },
+  "25": {
+   "tap": {
+    "density": 25,
+    "startKmh": 71,
+    "endMeanKmh": 70.3,
+    "endMinKmh": 63.3,
+    "stops": 0,
+    "jam": false,
+    "flowPerHour": 1757
+   },
+   "noTap": {
+    "density": 25,
+    "startKmh": 71,
+    "endMeanKmh": 71,
+    "endMinKmh": 71,
+    "stops": 0,
+    "jam": false,
+    "flowPerHour": 1774
+   }
+  },
+  "30": {
+   "tap": {
+    "density": 30,
+    "startKmh": 59.9,
+    "endMeanKmh": 49.4,
+    "endMinKmh": 19,
+    "stops": 0,
+    "jam": true,
+    "flowPerHour": 1483
+   },
+   "noTap": {
+    "density": 30,
+    "startKmh": 59.9,
+    "endMeanKmh": 59.9,
+    "endMinKmh": 59.9,
+    "stops": 0,
+    "jam": false,
+    "flowPerHour": 1797
+   }
+  },
+  "35": {
+   "tap": {
+    "density": 35,
+    "startKmh": 50.4,
+    "endMeanKmh": 40,
+    "endMinKmh": 6.2,
+    "stops": 28,
+    "jam": true,
+    "flowPerHour": 1401
+   },
+   "noTap": {
+    "density": 35,
+    "startKmh": 50.4,
+    "endMeanKmh": 50.4,
+    "endMinKmh": 50.4,
+    "stops": 0,
+    "jam": false,
+    "flowPerHour": 1764
+   }
+  },
+  "40": {
+   "tap": {
+    "density": 40,
+    "startKmh": 42.6,
+    "endMeanKmh": 34.6,
+    "endMinKmh": 0,
+    "stops": 112,
+    "jam": true,
+    "flowPerHour": 1384
+   },
+   "noTap": {
+    "density": 40,
+    "startKmh": 42.6,
+    "endMeanKmh": 42.6,
+    "endMinKmh": 42.6,
+    "stops": 0,
+    "jam": false,
+    "flowPerHour": 1705
+   }
+  },
+  "45": {
+   "tap": {
+    "density": 45,
+    "startKmh": 36.3,
+    "endMeanKmh": 30.3,
+    "endMinKmh": 0,
+    "stops": 317,
+    "jam": true,
+    "flowPerHour": 1364
+   },
+   "noTap": {
+    "density": 45,
+    "startKmh": 36.3,
+    "endMeanKmh": 36.3,
+    "endMinKmh": 36.3,
+    "stops": 0,
+    "jam": false,
+    "flowPerHour": 1632
+   }
+  },
+  "50": {
+   "tap": {
+    "density": 50,
+    "startKmh": 31.1,
+    "endMeanKmh": 25.3,
+    "endMinKmh": 3.4,
+    "stops": 250,
+    "jam": true,
+    "flowPerHour": 1265
+   },
+   "noTap": {
+    "density": 50,
+    "startKmh": 31.1,
+    "endMeanKmh": 31.1,
+    "endMinKmh": 31.1,
+    "stops": 0,
+    "jam": false,
+    "flowPerHour": 1554
+   }
+  },
+  "60": {
+   "tap": {
+    "density": 60,
+    "startKmh": 23.2,
+    "endMeanKmh": 18.9,
+    "endMinKmh": 0,
+    "stops": 1093,
+    "jam": true,
+    "flowPerHour": 1134
+   },
+   "noTap": {
+    "density": 60,
+    "startKmh": 23.2,
+    "endMeanKmh": 23.2,
+    "endMinKmh": 23.2,
+    "stops": 0,
+    "jam": false,
+    "flowPerHour": 1390
+   }
+  }
+ },
+ "tapSize": {
+  "0.5_1": {
+   "density": 35,
+   "startKmh": 50.4,
+   "endMeanKmh": 40.3,
+   "endMinKmh": 5,
+   "stops": 0,
+   "jam": true,
+   "flowPerHour": 1409
+  },
+  "0.5_3": {
+   "density": 35,
+   "startKmh": 50.4,
+   "endMeanKmh": 40.1,
+   "endMinKmh": 4.7,
+   "stops": 0,
+   "jam": true,
+   "flowPerHour": 1405
+  },
+  "1_1": {
+   "density": 35,
+   "startKmh": 50.4,
+   "endMeanKmh": 40.5,
+   "endMinKmh": 5,
+   "stops": 0,
+   "jam": true,
+   "flowPerHour": 1416
+  },
+  "1_3": {
+   "density": 35,
+   "startKmh": 50.4,
+   "endMeanKmh": 40.1,
+   "endMinKmh": 4.7,
+   "stops": 0,
+   "jam": true,
+   "flowPerHour": 1403
+  },
+  "2_1": {
+   "density": 35,
+   "startKmh": 50.4,
+   "endMeanKmh": 40.1,
+   "endMinKmh": 4.7,
+   "stops": 0,
+   "jam": true,
+   "flowPerHour": 1405
+  },
+  "2_3": {
+   "density": 35,
+   "startKmh": 50.4,
+   "endMeanKmh": 39.9,
+   "endMinKmh": 6.2,
+   "stops": 0,
+   "jam": true,
+   "flowPerHour": 1396
+  },
+  "3_1": {
+   "density": 35,
+   "startKmh": 50.4,
+   "endMeanKmh": 40.1,
+   "endMinKmh": 4.7,
+   "stops": 0,
+   "jam": true,
+   "flowPerHour": 1404
+  },
+  "3_3": {
+   "density": 35,
+   "startKmh": 50.4,
+   "endMeanKmh": 40,
+   "endMinKmh": 6.2,
+   "stops": 28,
+   "jam": true,
+   "flowPerHour": 1401
+  },
+  "5_1": {
+   "density": 35,
+   "startKmh": 50.4,
+   "endMeanKmh": 39.9,
+   "endMinKmh": 5.3,
+   "stops": 0,
+   "jam": true,
+   "flowPerHour": 1397
+  },
+  "5_3": {
+   "density": 35,
+   "startKmh": 50.4,
+   "endMeanKmh": 40,
+   "endMinKmh": 6.2,
+   "stops": 33,
+   "jam": true,
+   "flowPerHour": 1400
+  }
+ },
+ "headway": {
+  "1": {
+   "density": 30,
+   "startKmh": 79,
+   "endMeanKmh": 79,
+   "endMinKmh": 78.1,
+   "stops": 20,
+   "jam": false,
+   "flowPerHour": 2369
+  },
+  "2": {
+   "density": 30,
+   "startKmh": 46.5,
+   "endMeanKmh": 40.9,
+   "endMinKmh": 13.5,
+   "stops": 0,
+   "jam": true,
+   "flowPerHour": 1226
+  },
+  "3": {
+   "density": 30,
+   "startKmh": 31.5,
+   "endMeanKmh": 30.6,
+   "endMinKmh": 16.1,
+   "stops": 1,
+   "jam": false,
+   "flowPerHour": 919
+  },
+  "1.5": {
+   "density": 30,
+   "startKmh": 59.9,
+   "endMeanKmh": 49.4,
+   "endMinKmh": 19,
+   "stops": 0,
+   "jam": true,
+   "flowPerHour": 1483
+  },
+  "2.5": {
+   "density": 30,
+   "startKmh": 37.6,
+   "endMeanKmh": 35.3,
+   "endMinKmh": 14.4,
+   "stops": 0,
+   "jam": true,
+   "flowPerHour": 1058
+  }
+ },
+ "reaction": {
+  "0": {
+   "density": 35,
+   "startKmh": 50.4,
+   "endMeanKmh": 39.8,
+   "endMinKmh": 3.1,
+   "stops": 248,
+   "jam": true,
+   "flowPerHour": 1392
+  },
+  "0.3": {
+   "density": 35,
+   "startKmh": 50.4,
+   "endMeanKmh": 39.9,
+   "endMinKmh": 3.7,
+   "stops": 0,
+   "jam": true,
+   "flowPerHour": 1397
+  },
+  "0.6": {
+   "density": 35,
+   "startKmh": 50.4,
+   "endMeanKmh": 40,
+   "endMinKmh": 6.2,
+   "stops": 28,
+   "jam": true,
+   "flowPerHour": 1401
+  },
+  "0.9": {
+   "density": 35,
+   "startKmh": 50.4,
+   "endMeanKmh": 31.2,
+   "endMinKmh": 0,
+   "stops": 789,
+   "jam": true,
+   "flowPerHour": 1091
+  },
+  "1.2": {
+   "density": 35,
+   "startKmh": 50.4,
+   "endMeanKmh": 19.6,
+   "endMinKmh": 0,
+   "stops": 1073,
+   "jam": true,
+   "flowPerHour": 685
+  }
+ },
+ "smooth": {
+  "0": {
+   "density": 35,
+   "startKmh": 50.4,
+   "endMeanKmh": 40,
+   "endMinKmh": 6.2,
+   "stops": 28,
+   "jam": true,
+   "flowPerHour": 1401
+  },
+  "0.05": {
+   "density": 35,
+   "startKmh": 50.4,
+   "endMeanKmh": 39.4,
+   "endMinKmh": 6.3,
+   "stops": 9,
+   "jam": true,
+   "flowPerHour": 1379
+  },
+  "0.1": {
+   "density": 35,
+   "startKmh": 50.4,
+   "endMeanKmh": 38.4,
+   "endMinKmh": 7.6,
+   "stops": 17,
+   "jam": true,
+   "flowPerHour": 1345
+  },
+  "0.2": {
+   "density": 35,
+   "startKmh": 50.4,
+   "endMeanKmh": 36.8,
+   "endMinKmh": 8.7,
+   "stops": 0,
+   "jam": true,
+   "flowPerHour": 1288
+  },
+  "0.3": {
+   "density": 35,
+   "startKmh": 50.4,
+   "endMeanKmh": 34.6,
+   "endMinKmh": 9,
+   "stops": 0,
+   "jam": true,
+   "flowPerHour": 1212
+  },
+  "0.5": {
+   "density": 35,
+   "startKmh": 50.4,
+   "endMeanKmh": 31.6,
+   "endMinKmh": 9,
+   "stops": 1,
+   "jam": true,
+   "flowPerHour": 1106
+  }
+ },
+ "smart": {
+  "0": {
+   "density": 35,
+   "startKmh": 50.4,
+   "endMeanKmh": 40,
+   "endMinKmh": 6.2,
+   "stops": 28,
+   "jam": true,
+   "flowPerHour": 1401
+  },
+  "1": {
+   "density": 35,
+   "startKmh": 50.4,
+   "endMeanKmh": 50.4,
+   "endMinKmh": 50.3,
+   "stops": 0,
+   "jam": false,
+   "flowPerHour": 1764
+  },
+  "0.05": {
+   "density": 35,
+   "startKmh": 50.4,
+   "endMeanKmh": 40.2,
+   "endMinKmh": 5.1,
+   "stops": 0,
+   "jam": true,
+   "flowPerHour": 1405
+  },
+  "0.1": {
+   "density": 35,
+   "startKmh": 50.4,
+   "endMeanKmh": 40.1,
+   "endMinKmh": 5.5,
+   "stops": 0,
+   "jam": true,
+   "flowPerHour": 1404
+  },
+  "0.2": {
+   "density": 35,
+   "startKmh": 50.4,
+   "endMeanKmh": 40,
+   "endMinKmh": 6,
+   "stops": 0,
+   "jam": true,
+   "flowPerHour": 1400
+  },
+  "0.3": {
+   "density": 35,
+   "startKmh": 50.4,
+   "endMeanKmh": 40.2,
+   "endMinKmh": 7.5,
+   "stops": 0,
+   "jam": true,
+   "flowPerHour": 1406
+  },
+  "0.5": {
+   "density": 35,
+   "startKmh": 50.4,
+   "endMeanKmh": 44.1,
+   "endMinKmh": 22.9,
+   "stops": 0,
+   "jam": false,
+   "flowPerHour": 1544
+  }
+ },
+ "fewer": {
+  "22": {
+   "density": 22,
+   "startKmh": 78,
+   "endMeanKmh": 78,
+   "endMinKmh": 77.9,
+   "stops": 0,
+   "jam": false,
+   "flowPerHour": 1716
+  },
+  "24": {
+   "density": 24,
+   "startKmh": 73.3,
+   "endMeanKmh": 73.2,
+   "endMinKmh": 70.4,
+   "stops": 0,
+   "jam": false,
+   "flowPerHour": 1757
+  },
+  "25": {
+   "density": 25,
+   "startKmh": 71,
+   "endMeanKmh": 70.3,
+   "endMinKmh": 63.3,
+   "stops": 0,
+   "jam": false,
+   "flowPerHour": 1757
+  },
+  "26": {
+   "density": 26,
+   "startKmh": 68.7,
+   "endMeanKmh": 66.6,
+   "endMinKmh": 54.8,
+   "stops": 0,
+   "jam": false,
+   "flowPerHour": 1733
+  },
+  "28": {
+   "density": 28,
+   "startKmh": 64.2,
+   "endMeanKmh": 57.7,
+   "endMinKmh": 35.6,
+   "stops": 0,
+   "jam": false,
+   "flowPerHour": 1615
+  },
+  "30": {
+   "density": 30,
+   "startKmh": 59.9,
+   "endMeanKmh": 49.4,
+   "endMinKmh": 19,
+   "stops": 0,
+   "jam": true,
+   "flowPerHour": 1483
+  },
+  "32": {
+   "density": 32,
+   "startKmh": 55.9,
+   "endMeanKmh": 44.3,
+   "endMinKmh": 10,
+   "stops": 15,
+   "jam": true,
+   "flowPerHour": 1417
+  },
+  "35": {
+   "density": 35,
+   "startKmh": 50.4,
+   "endMeanKmh": 40,
+   "endMinKmh": 6.2,
+   "stops": 28,
+   "jam": true,
+   "flowPerHour": 1401
+  }
+ },
+ "waveKmh": -10.5
+}

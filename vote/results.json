@@ -1,0 +1,527 @@
+{
+ "meta": {
+  "date": "2026-12-23",
+  "voters": 1000,
+  "elections": 5000,
+  "note": "loser = would lose a one-on-one vote against every other candidate; favourite = would win a one-on-one vote against every other candidate"
+ },
+ "k": {
+  "3": {
+   "k": 3,
+   "split": 0,
+   "elections": 5000,
+   "hasFavourite": 4984,
+   "hasLoser": 4992,
+   "winnerUnderHalf": 2126,
+   "systems": {
+    "plurality": {
+     "loserWins": 145,
+     "favouriteLoses": 800,
+     "worstWins": 142,
+     "bestWins": 4194,
+     "spoiled": 812,
+     "dist": 1.4628400390797323,
+     "happiness": 0.9568666268765954
+    },
+    "runoff": {
+     "loserWins": 0,
+     "favouriteLoses": 198,
+     "worstWins": 8,
+     "bestWins": 4740,
+     "spoiled": 210,
+     "dist": 1.4514922228891163,
+     "happiness": 0.9921297952953751
+    },
+    "ranked": {
+     "loserWins": 0,
+     "favouriteLoses": 199,
+     "worstWins": 8,
+     "bestWins": 4739,
+     "spoiled": 203,
+     "dist": 1.4514994183322214,
+     "happiness": 0.9921074355639691
+    },
+    "approval": {
+     "loserWins": 4,
+     "favouriteLoses": 564,
+     "worstWins": 2,
+     "bestWins": 4429,
+     "spoiled": 571,
+     "dist": 1.4580447856928826,
+     "happiness": 0.9717678047729231
+    },
+    "points": {
+     "loserWins": 0,
+     "favouriteLoses": 350,
+     "worstWins": 0,
+     "bestWins": 4631,
+     "spoiled": 356,
+     "dist": 1.4532992464987875,
+     "happiness": 0.9865144965617522
+    }
+   }
+  },
+  "4": {
+   "k": 4,
+   "split": 0,
+   "elections": 5000,
+   "hasFavourite": 4979,
+   "hasLoser": 4986,
+   "winnerUnderHalf": 3830,
+   "systems": {
+    "plurality": {
+     "loserWins": 82,
+     "favouriteLoses": 1415,
+     "worstWins": 89,
+     "bestWins": 3572,
+     "spoiled": 1522,
+     "dist": 1.4324426293034367,
+     "happiness": 0.9081154419519318
+    },
+    "runoff": {
+     "loserWins": 0,
+     "favouriteLoses": 551,
+     "worstWins": 4,
+     "bestWins": 4380,
+     "spoiled": 685,
+     "dist": 1.407429452743574,
+     "happiness": 0.9761008846766953
+    },
+    "ranked": {
+     "loserWins": 0,
+     "favouriteLoses": 475,
+     "worstWins": 2,
+     "bestWins": 4465,
+     "spoiled": 522,
+     "dist": 1.4047946255595847,
+     "happiness": 0.983262305865166
+    },
+    "approval": {
+     "loserWins": 0,
+     "favouriteLoses": 806,
+     "worstWins": 1,
+     "bestWins": 4186,
+     "spoiled": 1294,
+     "dist": 1.4116434469692616,
+     "happiness": 0.9646473109017961
+    },
+    "points": {
+     "loserWins": 0,
+     "favouriteLoses": 487,
+     "worstWins": 0,
+     "bestWins": 4494,
+     "spoiled": 686,
+     "dist": 1.404761194505528,
+     "happiness": 0.9833531709740158
+    }
+   }
+  },
+  "5": {
+   "k": 5,
+   "split": 0,
+   "elections": 5000,
+   "hasFavourite": 4980,
+   "hasLoser": 4988,
+   "winnerUnderHalf": 4568,
+   "systems": {
+    "plurality": {
+     "loserWins": 42,
+     "favouriteLoses": 1827,
+     "worstWins": 39,
+     "bestWins": 3140,
+     "spoiled": 1950,
+     "dist": 1.4219673465460612,
+     "happiness": 0.8757959476728484
+    },
+    "runoff": {
+     "loserWins": 0,
+     "favouriteLoses": 877,
+     "worstWins": 1,
+     "bestWins": 4055,
+     "spoiled": 1183,
+     "dist": 1.3872473023720933,
+     "happiness": 0.9619551296545592
+    },
+    "ranked": {
+     "loserWins": 0,
+     "favouriteLoses": 745,
+     "worstWins": 0,
+     "bestWins": 4183,
+     "spoiled": 883,
+     "dist": 1.3815301899788381,
+     "happiness": 0.9761423733294878
+    },
+    "approval": {
+     "loserWins": 0,
+     "favouriteLoses": 1124,
+     "worstWins": 0,
+     "bestWins": 3883,
+     "spoiled": 1819,
+     "dist": 1.3895106691538939,
+     "happiness": 0.9563384942186307
+    },
+    "points": {
+     "loserWins": 0,
+     "favouriteLoses": 566,
+     "worstWins": 0,
+     "bestWins": 4427,
+     "spoiled": 864,
+     "dist": 1.377557672475115,
+     "happiness": 0.9860003348232532
+    }
+   }
+  },
+  "6": {
+   "k": 6,
+   "split": 0,
+   "elections": 5000,
+   "hasFavourite": 4965,
+   "hasLoser": 4985,
+   "winnerUnderHalf": 4885,
+   "systems": {
+    "plurality": {
+     "loserWins": 26,
+     "favouriteLoses": 2313,
+     "worstWins": 25,
+     "bestWins": 2668,
+     "spoiled": 2384,
+     "dist": 1.421387125118687,
+     "happiness": 0.8363125758541189
+    },
+    "runoff": {
+     "loserWins": 0,
+     "favouriteLoses": 1289,
+     "worstWins": 0,
+     "bestWins": 3663,
+     "spoiled": 1664,
+     "dist": 1.3779483099314298,
+     "happiness": 0.940083632116388
+    },
+    "ranked": {
+     "loserWins": 0,
+     "favouriteLoses": 1121,
+     "worstWins": 0,
+     "bestWins": 3822,
+     "spoiled": 1299,
+     "dist": 1.3687502609175266,
+     "happiness": 0.9620568663680641
+    },
+    "approval": {
+     "loserWins": 0,
+     "favouriteLoses": 1246,
+     "worstWins": 0,
+     "bestWins": 3732,
+     "spoiled": 2146,
+     "dist": 1.3713138310795387,
+     "happiness": 0.9559327494379025
+    },
+    "points": {
+     "loserWins": 0,
+     "favouriteLoses": 557,
+     "worstWins": 0,
+     "bestWins": 4414,
+     "spoiled": 930,
+     "dist": 1.3576816665932132,
+     "happiness": 0.9884986493545739
+    }
+   }
+  },
+  "8": {
+   "k": 8,
+   "split": 0,
+   "elections": 5000,
+   "hasFavourite": 4970,
+   "hasLoser": 4986,
+   "winnerUnderHalf": 4990,
+   "systems": {
+    "plurality": {
+     "loserWins": 16,
+     "favouriteLoses": 2990,
+     "worstWins": 16,
+     "bestWins": 1997,
+     "spoiled": 2769,
+     "dist": 1.42889352278372,
+     "happiness": 0.7731008728365438
+    },
+    "runoff": {
+     "loserWins": 0,
+     "favouriteLoses": 2002,
+     "worstWins": 0,
+     "bestWins": 2957,
+     "spoiled": 2341,
+     "dist": 1.3702731292804327,
+     "happiness": 0.9047560025857354
+    },
+    "ranked": {
+     "loserWins": 0,
+     "favouriteLoses": 1805,
+     "worstWins": 0,
+     "bestWins": 3138,
+     "spoiled": 2043,
+     "dist": 1.3545506063012893,
+     "happiness": 0.9400671064371224
+    },
+    "approval": {
+     "loserWins": 0,
+     "favouriteLoses": 1458,
+     "worstWins": 0,
+     "bestWins": 3529,
+     "spoiled": 2281,
+     "dist": 1.347581871361796,
+     "happiness": 0.9557181392572155
+    },
+    "points": {
+     "loserWins": 0,
+     "favouriteLoses": 646,
+     "worstWins": 0,
+     "bestWins": 4345,
+     "spoiled": 947,
+     "dist": 1.3325507551162064,
+     "happiness": 0.9894764175853422
+    }
+   }
+  }
+ },
+ "split": {
+  "3": {
+   "k": 3,
+   "split": 1.5,
+   "elections": 5000,
+   "hasFavourite": 4984,
+   "hasLoser": 4978,
+   "winnerUnderHalf": 2536,
+   "systems": {
+    "plurality": {
+     "loserWins": 418,
+     "favouriteLoses": 1544,
+     "worstWins": 450,
+     "bestWins": 3422,
+     "spoiled": 1554,
+     "dist": 2.2458455591349002,
+     "happiness": 0.7914162952628393
+    },
+    "runoff": {
+     "loserWins": 0,
+     "favouriteLoses": 543,
+     "worstWins": 42,
+     "bestWins": 4349,
+     "spoiled": 552,
+     "dist": 2.1775416812553097,
+     "happiness": 0.9587692084594236
+    },
+    "ranked": {
+     "loserWins": 0,
+     "favouriteLoses": 546,
+     "worstWins": 43,
+     "bestWins": 4352,
+     "spoiled": 551,
+     "dist": 2.1775409121794027,
+     "happiness": 0.9587710927901162
+    },
+    "approval": {
+     "loserWins": 4,
+     "favouriteLoses": 624,
+     "worstWins": 13,
+     "bestWins": 4359,
+     "spoiled": 632,
+     "dist": 2.1759071434055155,
+     "happiness": 0.9627740275031581
+    },
+    "points": {
+     "loserWins": 0,
+     "favouriteLoses": 702,
+     "worstWins": 14,
+     "bestWins": 4250,
+     "spoiled": 710,
+     "dist": 2.187364810818515,
+     "happiness": 0.9347013312005665
+    }
+   }
+  },
+  "5": {
+   "k": 5,
+   "split": 1.5,
+   "elections": 5000,
+   "hasFavourite": 4969,
+   "hasLoser": 4973,
+   "winnerUnderHalf": 4633,
+   "systems": {
+    "plurality": {
+     "loserWins": 328,
+     "favouriteLoses": 2975,
+     "worstWins": 278,
+     "bestWins": 2066,
+     "spoiled": 2364,
+     "dist": 2.26691422029615,
+     "happiness": 0.5920641048715974
+    },
+    "runoff": {
+     "loserWins": 0,
+     "favouriteLoses": 1555,
+     "worstWins": 11,
+     "bestWins": 3427,
+     "spoiled": 1765,
+     "dist": 2.1145618739762444,
+     "happiness": 0.8926475156084053
+    },
+    "ranked": {
+     "loserWins": 0,
+     "favouriteLoses": 1746,
+     "worstWins": 7,
+     "bestWins": 3312,
+     "spoiled": 1470,
+     "dist": 2.113369335763127,
+     "happiness": 0.8950003326945313
+    },
+    "approval": {
+     "loserWins": 0,
+     "favouriteLoses": 1015,
+     "worstWins": 0,
+     "bestWins": 3895,
+     "spoiled": 1834,
+     "dist": 2.0846952607559937,
+     "happiness": 0.9515728205725281
+    },
+    "points": {
+     "loserWins": 0,
+     "favouriteLoses": 911,
+     "worstWins": 0,
+     "bestWins": 4092,
+     "spoiled": 1269,
+     "dist": 2.081692870466492,
+     "happiness": 0.9574963835197406
+    }
+   }
+  }
+ },
+ "story": {
+  "names": {
+   "0": "Juniper",
+   "1": "Rex",
+   "2": "Olive"
+  },
+  "rex": 1,
+  "olive": 2,
+  "juniper": 0,
+  "votes": {
+   "Rex": 350,
+   "Olive": 328,
+   "Juniper": 322
+  },
+  "oneOnOne": {
+   "OliveVsRex": [
+    622,
+    378
+   ],
+   "JuniperVsRex": [
+    624,
+    376
+   ],
+   "OliveVsJuniper": [
+    521,
+    479
+   ]
+  },
+  "rexLast": 596,
+  "winners": {
+   "plurality": "Rex",
+   "runoff": "Olive",
+   "ranked": "Olive",
+   "approval": "Olive",
+   "points": "Olive"
+  },
+  "rankedRounds": [
+   [
+    322,
+    350,
+    328
+   ],
+   [
+    0,
+    378,
+    622
+   ]
+  ],
+  "approval": [
+   601,
+   377,
+   616
+  ],
+  "avgDistance": {
+   "Rex": 1.6219928589508787,
+   "Olive": 1.3117582330820876,
+   "Juniper": 1.3235935067882392
+  },
+  "withoutJuniper": {
+   "Rex": 378,
+   "Olive": 622,
+   "winner": "Olive"
+  },
+  "tactical": {
+   "Rex": 378,
+   "Olive": 622,
+   "winner": "Olive"
+  }
+ },
+ "squeeze": {
+  "elections": 5000,
+  "times": 200,
+  "example": {
+   "firstRound": [
+    280,
+    364,
+    356
+   ],
+   "favourite": 0,
+   "rankedWinner": 1,
+   "M": [
+    [
+     0,
+     618,
+     644
+    ],
+    [
+     382,
+     0,
+     628
+    ],
+    [
+     356,
+     372,
+     0
+    ]
+   ]
+  }
+ },
+ "tactical5": {
+  "elections": 2000,
+  "sameWinner": 1496,
+  "loserWins": 0,
+  "avgVotesOutsideTopTwoWhenHonest": 373.3405
+ },
+ "copycat": {
+  "elections": 5000,
+  "distance": 0.3,
+  "plurality": {
+   "loserNowWins": 910,
+   "copycatWins": 1833,
+   "sameWinner": 2257
+  },
+  "ranked": {
+   "loserNowWins": 57,
+   "copycatWins": 2092,
+   "sameWinner": 2851
+  },
+  "points": {
+   "loserNowWins": 0,
+   "copycatWins": 2070,
+   "sameWinner": 2930
+  },
+  "approval": {
+   "loserNowWins": 12,
+   "copycatWins": 2119,
+   "sameWinner": 2869
+  },
+  "avgWinnerShareBefore": 0.6948723999999992
+ }
+}

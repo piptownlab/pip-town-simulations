@@ -1,0 +1,319 @@
+{
+ "model": {
+  "buyers": 100,
+  "limitLow": 0.1,
+  "limitHigh": 10,
+  "bakers": 20,
+  "oven": 5,
+  "costLow": 1,
+  "costHigh": 8.6,
+  "up": 0.02,
+  "cut": 0.1,
+  "soloCost": 2
+ },
+ "solo": {
+  "startPrice": 9,
+  "price": 6,
+  "loaves": 41,
+  "profit": 163.8,
+  "noBread": 59,
+  "couldPayCost": 81,
+  "weeksToSettle": 16
+ },
+ "soloTable": [
+  {
+   "price": 2,
+   "loaves": 81,
+   "profit": 0
+  },
+  {
+   "price": 3,
+   "loaves": 71,
+   "profit": 71
+  },
+  {
+   "price": 4,
+   "loaves": 61,
+   "profit": 122
+  },
+  {
+   "price": 5,
+   "loaves": 51,
+   "profit": 153
+  },
+  {
+   "price": 6,
+   "loaves": 41,
+   "profit": 164
+  },
+  {
+   "price": 7,
+   "loaves": 31,
+   "profit": 155
+  },
+  {
+   "price": 8,
+   "loaves": 21,
+   "profit": 126
+  },
+  {
+   "price": 9,
+   "loaves": 11,
+   "profit": 77
+  },
+  {
+   "price": 10,
+   "loaves": 1,
+   "profit": 8
+  }
+ ],
+ "duo": {
+  "startPrice": 6,
+  "price": 2,
+  "loaves": 81,
+  "profit": 0,
+  "dayAtCost": 40
+ },
+ "cross": {
+  "price": 5.05,
+  "loaves": 50
+ },
+ "many9": {
+  "startPrice": 9,
+  "price": 4.98,
+  "loaves": 50.8,
+  "open": 20,
+  "turnedAway": 0.4,
+  "profit": 102.5,
+  "daysToSettle": 53,
+  "day10": 8,
+  "day30": 6.24,
+  "day60": 5.18
+ },
+ "many1": {
+  "startPrice": 1,
+  "price": 5.07,
+  "loaves": 49.9,
+  "open": 20,
+  "turnedAway": 0.4,
+  "profit": 103.4,
+  "daysToSettle": 121,
+  "day10": 3.53,
+  "day30": 3.78,
+  "day60": 4.12
+ },
+ "atRest": {
+  "bakersSelling": 11,
+  "lastBakerCost": 5,
+  "firstIdleCost": 5.4,
+  "cheapestBakerProfitPerLoaf": 3.98
+ },
+ "starts": [
+  {
+   "start": 1,
+   "price": 5.07,
+   "loaves": 49.9
+  },
+  {
+   "start": 2,
+   "price": 5.07,
+   "loaves": 49.9
+  },
+  {
+   "start": 3,
+   "price": 5.04,
+   "loaves": 50.3
+  },
+  {
+   "start": 4,
+   "price": 5.08,
+   "loaves": 49.8
+  },
+  {
+   "start": 5,
+   "price": 4.99,
+   "loaves": 50.7
+  },
+  {
+   "start": 6,
+   "price": 4.98,
+   "loaves": 50.8
+  },
+  {
+   "start": 7,
+   "price": 4.99,
+   "loaves": 50.6
+  },
+  {
+   "start": 8,
+   "price": 4.99,
+   "loaves": 50.7
+  },
+  {
+   "start": 9,
+   "price": 4.98,
+   "loaves": 50.8
+  },
+  {
+   "start": 10,
+   "price": 4.98,
+   "loaves": 50.7
+  }
+ ],
+ "towns": {
+  "n": 100,
+  "avgGap": 0.18,
+  "maxGap": 0.67,
+  "within25c": 79,
+  "lowCross": 3.75,
+  "highCross": 6.1
+ },
+ "rules": [
+  {
+   "up": 0.02,
+   "cut": 0.1,
+   "from9": 4.99,
+   "from1": 5.1
+  },
+  {
+   "up": 0.05,
+   "cut": 0.1,
+   "from9": 5.3,
+   "from1": 5.5
+  },
+  {
+   "up": 0.1,
+   "cut": 0.1,
+   "from9": 5.66,
+   "from1": 5.7
+  },
+  {
+   "up": 0.1,
+   "cut": 0.02,
+   "from9": 6.74,
+   "from1": 7.99
+  }
+ ],
+ "festival": {
+  "priceBefore": 4.98,
+  "loavesBefore": 50.7,
+  "price": 6.09,
+  "loaves": 59.7,
+  "open": 20,
+  "turnedAway": 0.5,
+  "profit": 162.4,
+  "profitBefore": 102.5,
+  "newCross": {
+   "price": 5.85,
+   "loaves": 63
+  }
+ },
+ "flour": {
+  "priceBefore": 4.98,
+  "loavesBefore": 50.7,
+  "price": 6.15,
+  "loaves": 39.1,
+  "open": 20,
+  "turnedAway": 0.6,
+  "profit": 64.5,
+  "profitBefore": 102.5,
+  "costUp": 2,
+  "priceUp": 1.17,
+  "newCross": {
+   "price": 6.05,
+   "loaves": 40
+  }
+ },
+ "flourOther": [
+  {
+   "costUp": 1,
+   "price": 5.58,
+   "loaves": 44.8
+  },
+  {
+   "costUp": 3,
+   "price": 6.74,
+   "loaves": 33.3
+  },
+  {
+   "costUp": 4,
+   "price": 7.16,
+   "loaves": 28.9
+  }
+ ],
+ "cap3": {
+  "priceBefore": 4.98,
+  "loavesBefore": 50.7,
+  "price": 3,
+  "loaves": 30,
+  "open": 6,
+  "turnedAway": 41,
+  "profit": 30,
+  "profitBefore": 102.5,
+  "cap": 3,
+  "bakersWhoCanBake": 6,
+  "wantAt3": 71,
+  "avgLimitOfFed": 6.52,
+  "avgLimitOfFedBefore": 7.51
+ },
+ "capOther": [
+  {
+   "cap": 2,
+   "loaves": 15,
+   "turnedAway": 66,
+   "open": 3
+  },
+  {
+   "cap": 3,
+   "loaves": 30,
+   "turnedAway": 41,
+   "open": 6
+  },
+  {
+   "cap": 4,
+   "loaves": 40,
+   "turnedAway": 21,
+   "open": 8
+  },
+  {
+   "cap": 4.5,
+   "loaves": 45,
+   "turnedAway": 11,
+   "open": 9
+  },
+  {
+   "cap": 5,
+   "loaves": 51,
+   "turnedAway": 0.1,
+   "open": 11
+  },
+  {
+   "cap": 6,
+   "loaves": 50.7,
+   "turnedAway": 0.4,
+   "open": 13
+  }
+ ],
+ "soloCap3": {
+  "cap": 3,
+  "loaves": 71,
+  "profit": 71,
+  "loavesBefore": 41,
+  "simLoaves": 71,
+  "simProfit": 71
+ },
+ "deal": {
+  "price": 7,
+  "loaves": 31,
+  "profitAll": 92.3,
+  "profitFree": 102.5,
+  "bakersOpen": 20,
+  "ovenSpace": 80,
+  "avgUnsoldPerOpenBaker": 3.06,
+  "cheaterSold": 5,
+  "cheaterSoldBefore": 2.05,
+  "cheaterProfit": 29.5,
+  "cheaterProfitBefore": 12.3,
+  "daysToFallBack": 32
+ }
+}
