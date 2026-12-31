@@ -1,0 +1,814 @@
+{
+ "made": "2026-12-28",
+ "model": "sim/colony.mjs, 1 day = 500 ticks, 90 days unless noted",
+ "story": {
+  "seed": 66,
+  "dot": {
+   "id": 1,
+   "hatchTick": 4002,
+   "diedTick": 37270,
+   "ageDays": 66.5,
+   "crumbs": 115,
+   "digs": 12,
+   "feeds": 35,
+   "hauls": 75,
+   "patience": {
+    "thN": 0.47,
+    "thF": 0.88,
+    "thT": 0.28,
+    "thD": 0.86
+   }
+  },
+  "sister3Patience": {
+   "thN": 1.22,
+   "thF": 7.5,
+   "thT": 0.59,
+   "thD": 5.44
+  },
+  "sister8DiedOutsideTick": 4169,
+  "days": {
+   "day9": {
+    "ants": 7,
+    "pantry": 15,
+    "dug": 14,
+    "young": 7
+   },
+   "day16": {
+    "ants": 7,
+    "pantry": 1,
+    "dug": 17,
+    "young": 38
+   },
+   "day17": {
+    "ants": 12,
+    "pantry": 1,
+    "dug": 18,
+    "young": 33
+   },
+   "day20": {
+    "ants": 31,
+    "pantry": 53,
+    "dug": 31,
+    "young": 36
+   },
+   "day30": {
+    "ants": 81,
+    "pantry": 177,
+    "dug": 84,
+    "young": 80
+   },
+   "day60": {
+    "ants": 343,
+    "pantry": 568,
+    "dug": 465,
+    "young": 80
+   },
+   "day75": {
+    "ants": 463,
+    "pantry": 645,
+    "dug": 605,
+    "young": 80
+   },
+   "day90": {
+    "ants": 530,
+    "pantry": 566,
+    "dug": 722,
+    "young": 80
+   }
+  },
+  "maxPantry": 645,
+  "busiestFifthRemovedDay60": {
+   "removed": 49,
+   "antsDay61": 302,
+   "antsDay90": 498
+  },
+  "queenRemovedDay60": {
+   "antsDay60": 343,
+   "antsDay61": 343,
+   "antsDay90": 235,
+   "antsDay110": 85,
+   "antsDay120": 27,
+   "lastAntDiesDay": 134,
+   "pantryDay134": 912,
+   "maxPantry": 948
+  },
+  "tidyShown": {
+   "seed": 1,
+   "heapsDay0": 124,
+   "heapsDay1": 72,
+   "heapsDay30": 22
+  }
+ },
+ "main300": {
+  "colonies": 300,
+  "failed": 0,
+  "antsDay90": {
+   "mean": 523.407,
+   "median": 523,
+   "min": 497,
+   "max": 548
+  },
+  "antsDay30": {
+   "mean": 76.313,
+   "median": 78,
+   "min": 32,
+   "max": 101
+  },
+  "antsDay60": {
+   "mean": 346.953,
+   "median": 349,
+   "min": 293,
+   "max": 375
+  },
+  "pantryDay90": {
+   "mean": 623.25,
+   "median": 624,
+   "min": 521,
+   "max": 758
+  },
+  "dugCells": {
+   "mean": 718.99,
+   "median": 721,
+   "min": 532,
+   "max": 879
+  },
+  "cellsPerAnt": {
+   "day30": 1.257,
+   "day45": 1.424,
+   "day60": 1.4,
+   "day90": 1.374
+  },
+  "hungerDeaths": 0,
+  "trashPilesOver150": {
+   "mean": 1,
+   "median": 1,
+   "min": 1,
+   "max": 1
+  },
+  "biggestPileShare": 0.997,
+  "work": {
+   "top20share": 0.357,
+   "shareUnder1ActionPerDay": 0.321,
+   "busiestTenthPerDay": 2.483,
+   "medianPerDay": 1.405,
+   "laziestTenthPerDay": 0.45,
+   "idleTimeShare": 0.274
+  },
+  "born": {
+   "mean": 679.857,
+   "median": 682,
+   "min": 618,
+   "max": 704
+  },
+  "diedOutside": {
+   "mean": 80.497,
+   "median": 80,
+   "min": 57,
+   "max": 105
+  },
+  "diedAge": {
+   "mean": 75.977,
+   "median": 77,
+   "min": 42,
+   "max": 105
+  }
+ },
+ "tests24": {
+  "control": {
+   "crumbs_d65_70": 1223.208,
+   "antsDay90": {
+    "mean": 523.25,
+    "median": 522,
+    "min": 505,
+    "max": 546
+   },
+   "day60": {
+    "ants": {
+     "mean": 350.25,
+     "median": 352,
+     "min": 333,
+     "max": 375
+    },
+    "pantry": 573.792
+   },
+   "day90": {
+    "ants": {
+     "mean": 523.25,
+     "median": 522,
+     "min": 505,
+     "max": 546
+    },
+    "pantry": 638.292
+   },
+   "day120": {
+    "ants": {
+     "mean": 536.875,
+     "median": 539,
+     "min": 520,
+     "max": 555
+    },
+    "pantry": 626.5
+   },
+   "day150": {
+    "ants": {
+     "mean": 537.167,
+     "median": 540,
+     "min": 516,
+     "max": 564
+    },
+    "pantry": 629.875
+   }
+  },
+  "removeBusiestFifthDay60": {
+   "removed": 50.417,
+   "ofAdults": 252.125,
+   "actionsPerDayRemoved": 2.859,
+   "restBefore_d55_60": 1.199,
+   "restAfter_d60_62": 1.379,
+   "restAfter_d65_70": 1.227,
+   "crumbs_d65_70": 1104.75,
+   "antsDay90": {
+    "mean": 502.875,
+    "median": 504,
+    "min": 484,
+    "max": 519
+   }
+  },
+  "removeLaziestFifthDay60": {
+   "removed": 50.417,
+   "ofAdults": 252.125,
+   "actionsPerDayRemoved": 0.643,
+   "restBefore_d55_60": 1.639,
+   "restAfter_d60_62": 1.614,
+   "restAfter_d65_70": 1.408,
+   "crumbs_d65_70": 1120.833,
+   "antsDay90": {
+    "mean": 485.5,
+    "median": 486,
+    "min": 471,
+    "max": 500
+   }
+  },
+  "identicalAnts": {
+   "antsDay90": {
+    "mean": 522.708,
+    "median": 524,
+    "min": 503,
+    "max": 542
+   },
+   "pantry": 445.708,
+   "top20share": 0.277,
+   "shareUnder1": 0.02
+  },
+  "trailRuleOffFromStart": {
+   "antsDay90": {
+    "mean": 487.667,
+    "median": 491,
+    "min": 465,
+    "max": 513
+   }
+  },
+  "trailRuleOffDay60": {
+   "day60": {
+    "ants": {
+     "mean": 350.25,
+     "median": 352,
+     "min": 333,
+     "max": 375
+    },
+    "pantry": 573.792
+   },
+   "day90": {
+    "ants": {
+     "mean": 508.708,
+     "median": 509,
+     "min": 489,
+     "max": 528
+    },
+    "pantry": 534.958
+   },
+   "day120": {
+    "ants": {
+     "mean": 516.375,
+     "median": 518,
+     "min": 499,
+     "max": 534
+    },
+    "pantry": 526.917
+   }
+  },
+  "sortingRuleOff": {
+   "antsDay90": {
+    "mean": 508.125,
+    "median": 507,
+    "min": 485,
+    "max": 534
+   },
+   "piles": {
+    "mean": 1,
+    "median": 1,
+    "min": 1,
+    "max": 1
+   },
+   "foodCells": 70.208
+  },
+  "queenRemovedDay60": {
+   "allDead": 24,
+   "lastDay": {
+    "mean": 131.958,
+    "median": 132,
+    "min": 129,
+    "max": 134
+   },
+   "day60": {
+    "ants": {
+     "mean": 350.25,
+     "median": 352,
+     "min": 333,
+     "max": 375
+    },
+    "pantry": 573.792
+   },
+   "day70": {
+    "ants": {
+     "mean": 332.125,
+     "median": 334,
+     "min": 316,
+     "max": 354
+    },
+    "pantry": 781.458
+   },
+   "day80": {
+    "ants": {
+     "mean": 299.5,
+     "median": 301,
+     "min": 286,
+     "max": 320
+    },
+    "pantry": 835.625
+   },
+   "day90": {
+    "ants": {
+     "mean": 242.583,
+     "median": 243,
+     "min": 228,
+     "max": 254
+    },
+    "pantry": 869.667
+   },
+   "day100": {
+    "ants": {
+     "mean": 165.583,
+     "median": 166,
+     "min": 147,
+     "max": 189
+    },
+    "pantry": 912.958
+   },
+   "day110": {
+    "ants": {
+     "mean": 83.583,
+     "median": 84,
+     "min": 69,
+     "max": 101
+    },
+    "pantry": 962.042
+   },
+   "day120": {
+    "ants": {
+     "mean": 30.417,
+     "median": 30,
+     "min": 22,
+     "max": 38
+    },
+    "pantry": 1002.5
+   },
+   "day130": {
+    "ants": {
+     "mean": 3.417,
+     "median": 3,
+     "min": 0,
+     "max": 7
+    },
+    "pantry": 976.458
+   }
+  },
+  "noApples10Days": {
+   "day60": {
+    "ants": {
+     "mean": 350.25,
+     "median": 352,
+     "min": 333,
+     "max": 375
+    },
+    "pantry": 573.792
+   },
+   "day70": {
+    "ants": {
+     "mean": 407.083,
+     "median": 415,
+     "min": 248,
+     "max": 436
+    },
+    "pantry": 4.625
+   },
+   "day75": {
+    "ants": {
+     "mean": 398.708,
+     "median": 425,
+     "min": 53,
+     "max": 455
+    },
+    "pantry": 404.042
+   },
+   "day90": {
+    "ants": {
+     "mean": 454.375,
+     "median": 474,
+     "min": 159,
+     "max": 515
+    },
+    "pantry": 599.208
+   },
+   "day120": {
+    "ants": {
+     "mean": 503.75,
+     "median": 507,
+     "min": 404,
+     "max": 538
+    },
+    "pantry": 623.75
+   }
+  },
+  "noApples5Days": {
+   "day60": {
+    "ants": {
+     "mean": 350.25,
+     "median": 352,
+     "min": 333,
+     "max": 375
+    },
+    "pantry": 573.792
+   },
+   "day70": {
+    "ants": {
+     "mean": 427.417,
+     "median": 430,
+     "min": 408,
+     "max": 444
+    },
+    "pantry": 581.292
+   },
+   "day90": {
+    "ants": {
+     "mean": 523.125,
+     "median": 525,
+     "min": 506,
+     "max": 541
+    },
+    "pantry": 620.792
+   },
+   "day120": {
+    "ants": {
+     "mean": 537.083,
+     "median": 537,
+     "min": 522,
+     "max": 557
+    },
+    "pantry": 625.25
+   }
+  }
+ },
+ "forage": {
+  "oneAnt": {
+   "runs": 200,
+   "crumbsPerDay": {
+    "mean": 0.264,
+    "median": 0.25,
+    "min": 0,
+    "max": 0.65
+   },
+   "firstCrumbHomeTicks": {
+    "mean": 736.832,
+    "median": 470,
+    "min": 24,
+    "max": 3512
+   }
+  },
+  "one_trail": {
+   "runs": 40,
+   "crumbsPerDay": {
+    "mean": 476.962,
+    "median": 478,
+    "min": 451.25,
+    "max": 498.75
+   },
+   "firstCrumbHomeTicks": {
+    "mean": 27.675,
+    "median": 25,
+    "min": 24,
+    "max": 69
+   }
+  },
+  "far_trail": {
+   "runs": 40,
+   "crumbsPerDay": {
+    "mean": 183,
+    "median": 182.75,
+    "min": 179.25,
+    "max": 191.5
+   },
+   "firstCrumbHomeTicks": {
+    "mean": 83.5,
+    "median": 77,
+    "min": 69,
+    "max": 145
+   }
+  },
+  "world_trail": {
+   "runs": 40,
+   "crumbsPerDay": {
+    "mean": 212.783,
+    "median": 206.4,
+    "min": 157.4,
+    "max": 277.5
+   },
+   "firstCrumbHomeTicks": {
+    "mean": 173.475,
+    "median": 144,
+    "min": 25,
+    "max": 550
+   }
+  },
+  "one_notrail": {
+   "runs": 40,
+   "crumbsPerDay": {
+    "mean": 18.8,
+    "median": 18.5,
+    "min": 15.75,
+    "max": 24.5
+   },
+   "firstCrumbHomeTicks": {
+    "mean": 27.675,
+    "median": 25,
+    "min": 24,
+    "max": 69
+   }
+  },
+  "far_notrail": {
+   "runs": 40,
+   "crumbsPerDay": {
+    "mean": 14.475,
+    "median": 14.5,
+    "min": 10,
+    "max": 17.5
+   },
+   "firstCrumbHomeTicks": {
+    "mean": 83.525,
+    "median": 77,
+    "min": 70,
+    "max": 145
+   }
+  },
+  "world_notrail": {
+   "runs": 40,
+   "crumbsPerDay": {
+    "mean": 109.105,
+    "median": 109.3,
+    "min": 83,
+    "max": 126.7
+   },
+   "firstCrumbHomeTicks": {
+    "mean": 173.45,
+    "median": 144,
+    "min": 25,
+    "max": 550
+   }
+  },
+  "nearfar": {
+   "runs": 40,
+   "crumbsPerDay": {
+    "mean": 204.475,
+    "median": 206,
+    "min": 176,
+    "max": 248
+   },
+   "firstCrumbHomeTicks": {
+    "mean": 26.425,
+    "median": 25,
+    "min": 24,
+    "max": 72
+   }
+  }
+ },
+ "tidy25ants250husks": {
+  "day0": {
+   "heaps": {
+    "mean": 130.6,
+    "median": 131,
+    "min": 115,
+    "max": 144
+   },
+   "biggest": 10.2
+  },
+  "day1": {
+   "heaps": {
+    "mean": 75.55,
+    "median": 76,
+    "min": 64,
+    "max": 89
+   },
+   "biggest": 15.05
+  },
+  "day2": {
+   "heaps": {
+    "mean": 55.725,
+    "median": 55,
+    "min": 47,
+    "max": 68
+   },
+   "biggest": 19.85
+  },
+  "day4": {
+   "heaps": {
+    "mean": 40.975,
+    "median": 40,
+    "min": 35,
+    "max": 52
+   },
+   "biggest": 23.175
+  },
+  "day8": {
+   "heaps": {
+    "mean": 30.275,
+    "median": 31,
+    "min": 24,
+    "max": 38
+   },
+   "biggest": 29.55
+  },
+  "day15": {
+   "heaps": {
+    "mean": 24.025,
+    "median": 24,
+    "min": 17,
+    "max": 32
+   },
+   "biggest": 36.65
+  },
+  "day30": {
+   "heaps": {
+    "mean": 19.425,
+    "median": 20,
+    "min": 13,
+    "max": 30
+   },
+   "biggest": 46.45
+  },
+  "day60": {
+   "heaps": {
+    "mean": 14.825,
+    "median": 14,
+    "min": 10,
+    "max": 23
+   },
+   "biggest": 65.325
+  }
+ },
+ "tidyRuleOff_day30_heaps": {
+  "mean": 130.6,
+  "median": 131,
+  "min": 115,
+  "max": 144
+ },
+ "sources": [
+  "Bonabeau, Theraulaz, Deneubourg 1996, Proc R Soc B: fixed response thresholds and division of labour",
+  "Deneubourg et al. 1991: The dynamics of collective sorting",
+  "Charbonneau, Sasaki, Dornhaus 2017, PLoS ONE 12(9) e0184074: Who needs 'lazy' workers? (Temnothorax rugatulus; removed most active 20% were replaced within a week, removed inactive 20% were not)"
+ ],
+ "added_for_10_minute_cut": {
+  "oneAntOneApple": {
+   "runs": 200,
+   "days": 20,
+   "medianTicksToFirstCrumbHome": 470,
+   "ticksPerDay": 500,
+   "runsNeverFound": 3,
+   "shownSeed": 40,
+   "shownFirstCrumbHomeTick": 470
+  },
+  "dotFirstTwoDays_seed66": {
+   "ticks": "4002-5000",
+   "foodTrips": 7,
+   "digs": 2,
+   "feeds": 2,
+   "trashHauls": 1,
+   "workersAlive": 7
+  },
+  "noApples10Days_seed66": {
+   "pantry": {
+    "day60": 568,
+    "day66": 584,
+    "day68": 483,
+    "day69": 271,
+    "day70": 39,
+    "day75": 367,
+    "day80": 510
+   },
+   "ants": {
+    "day60": 343,
+    "day70": 411,
+    "day90": 493
+   },
+   "hungerDeaths": 0,
+   "applesOnGround": {
+    "day60": 42,
+    "day66": 9,
+    "day68": 0
+   }
+  },
+  "noApples10Days_24colonies": {
+   "hungerDeathsPerColony": [
+    1,
+    4,
+    8,
+    2,
+    44,
+    0,
+    0,
+    66,
+    26,
+    0,
+    0,
+    0,
+    0,
+    73,
+    3,
+    67,
+    0,
+    10,
+    0,
+    0,
+    0,
+    0,
+    19,
+    346
+   ],
+   "coloniesWithNoHungerDeaths": 11,
+   "worst": {
+    "seed": 24,
+    "hungerDeaths": 346,
+    "antsDay75": 53
+   }
+  },
+  "nineCitiesDay90": {
+   "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "ants": [
+    521,
+    535,
+    521,
+    522,
+    527,
+    519,
+    521,
+    541,
+    540
+   ],
+   "dugCells": [
+    669,
+    666,
+    729,
+    756,
+    734,
+    766,
+    768,
+    612,
+    792
+   ]
+  },
+  "seed66_to_day150": {
+   "workerLifeDays": "45 to 75",
+   "day75": {
+    "ants": 463,
+    "deathsSoFar": 76
+   },
+   "day90": {
+    "ants": 530,
+    "deathsSoFar": 159
+   },
+   "day150": {
+    "ants": 539,
+    "deathsSoFar": 750
+   }
+  }
+ }
+}

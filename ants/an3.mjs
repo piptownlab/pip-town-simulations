@@ -1,0 +1,4 @@
+import fs from "fs"; const r = JSON.parse(fs.readFileSync("raw_main.json")); const out=[];
+for (const x of r) { if (Math.abs(x.ants-523)>8) continue; for (const y of x.first8) { const l=y.life; if (l.dead!=="age"||l.diedDay<58||l.diedDay>75) continue; if (l.crumbs<60||l.digs<8||l.feeds<15||l.hauls<3) continue; out.push([x.seed,x.ants,x.open,x.pantry,y.id,l.diedDay,l.crumbs,l.digs,l.feeds,l.hauls,l.lazy,l.where]); } }
+out.sort((a,b)=>(b[6]/100+b[7]/20+b[8]/40+b[9]/8)-(a[6]/100+a[7]/20+a[8]/40+a[9]/8)); console.log("seed ants open pantry id died crumbs digs feeds hauls lazy where"); for (const o of out.slice(0,14)) console.log(o.join(" "));
+const f=r.flatMap(x=>x.first8.map(y=>y.life)); const m=k=>{const a=f.map(l=>l[k]).sort((a,b)=>a-b);return [a[Math.floor(a.length*.1)],a[Math.floor(a.length/2)],a[Math.floor(a.length*.9)]]}; console.log("first8 p10/med/p90 crumbs",m("crumbs"),"digs",m("digs"),"feeds",m("feeds"),"hauls",m("hauls"),"died",m("diedDay"));

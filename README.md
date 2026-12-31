@@ -15,6 +15,8 @@ node sim.mjs
 
 That rewrites `results.json`. Other `.mjs` files in a folder are the model itself (`town.mjs`, `world.mjs` and so on) or extra checks made while writing the script.
 
+The `ants` folder is bigger: `node all.mjs` runs the 300 colonies and the tests (several minutes, it uses 4 worker threads), then `node mkres.mjs` writes `results.json`. The model is `colony.mjs`.
+
 ## Videos
 
 | Folder | Video |
@@ -43,6 +45,7 @@ That rewrites `results.json`. Other `.mjs` files in a folder are the model itsel
 | `old` | Why Doesn't Anything Live Forever? |
 | `lines` | Why the Other Line Always Moves Faster (I Ran It 10,000 Times) |
 | `jam` | One Driver Taps the Brakes. Watch the Whole Road. |
+| `ants` | How Do Ants Build a City With No Boss? |
 
 ## What these are
 

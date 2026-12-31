@@ -1,0 +1,2 @@
+import { Colony } from "./colony.mjs";
+for (const n of [1, 2, 3, 5, 8, 12, 20, 30, 50, 80]) { let s = 0; const N = 24; for (let i = 1; i <= N; i++) s += new Colony(i, { mode: "forage", n, apples: [[62, 24, 100000]] }).run(6).stat.delivered / 6; let s2 = 0; for (let i = 1; i <= N; i++) s2 += new Colony(i, { mode: "forage", n, scent: false, apples: [[62, 24, 100000]] }).run(6).stat.delivered / 6; console.log("ants", n, "per ant per day with trail", (s / N / n).toFixed(2), "without", (s2 / N / n).toFixed(2)); }
